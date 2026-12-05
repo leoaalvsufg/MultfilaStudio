@@ -15,6 +15,7 @@
 #include "libslic3r/libslic3r.h"
 #include "slic3r/GUI/wxExtensions.hpp"
 #include "slic3r/GUI/Widgets/Label.hpp"
+#include <string>
 #include <vector>
 #include <wx/clipbrd.h>
 #include <wx/panel.h>
@@ -31,8 +32,54 @@
 #include <wx/dataobj.h>
 #include <wx/statline.h>
 
+// Multfila Studio is a modified version of OrcaSlicer (AGPL-3.0).
+// MULTFILA_VERSION is expected to be provided by the build (libslic3r_version.h);
+// fall back to the upstream version so this file compiles either way.
+#ifdef MULTFILA_VERSION
+#define MULTFILA_ABOUT_VERSION MULTFILA_VERSION
+#elif defined(SoftFever_VERSION)
+#define MULTFILA_ABOUT_VERSION SoftFever_VERSION
+#else
+#define MULTFILA_ABOUT_VERSION SLIC3R_VERSION
+#endif
+
+#ifndef MULTFILA_UPSTREAM_VERSION
+#ifdef SoftFever_VERSION
+#define MULTFILA_UPSTREAM_VERSION SoftFever_VERSION
+#else
+#define MULTFILA_UPSTREAM_VERSION "2.5.3"
+#endif
+#endif
+
 namespace Slic3r {
 namespace GUI {
+
+namespace {
+
+const char* const s_multfila_source_url = "https://github.com/leoaalvsufg/MultfilaStudio";
+const char* const s_orcaslicer_url      = "https://github.com/OrcaSlicer/OrcaSlicer";
+
+// Credits and license notice required by AGPL-3.0 for this modified version (pt-BR, Multfila-specific).
+wxString multfila_credits_text()
+{
+    return wxString::FromUTF8(
+        "Multfila Studio é uma versão modificada do OrcaSlicer 2.5.3. "
+        "OrcaSlicer © SoftFever e colaboradores, baseado em Bambu Studio (Bambu Lab), "
+        "PrusaSlicer (Prusa Research) e Slic3r (Alessandro Ranellucci e a comunidade RepRap). "
+        "Distribuído sob a licença GNU AGPL-3.0. "
+        "Código-fonte: https://github.com/leoaalvsufg/MultfilaStudio");
+}
+
+// AGPL-3.0 section 5(a): the work carries prominent notices stating that it was modified, and a relevant date.
+wxString multfila_modified_notice()
+{
+    return wxString::FromUTF8(
+        "Aviso de modificação (AGPL-3.0, seção 5a): este programa foi modificado pela Multfila "
+        "em 2026-12-05 (marca, ícones, cores, perfis de filamento Multfila incluídos e configurações padrão). "
+        "Baseado no OrcaSlicer (SoftFever e colaboradores) — licença AGPL-3.0.");
+}
+
+} // namespace
 
 AboutDialogLogo::AboutDialogLogo(wxWindow* parent)
     : wxPanel(parent, wxID_ANY, wxDefaultPosition, wxDefaultSize)
@@ -105,6 +152,7 @@ void CopyrightsDialog::fill_entries()
         { "Admesh",                                         "",      "https://admesh.readthedocs.io/" },
         { "Anti-Grain Geometry",                            "",      "http://antigrain.com" },
         { "ArcWelderLib",                                   "",      "https://plugins.octoprint.org/plugins/arc_welder" },
+        { "Bambu Studio",                                   "",      "https://github.com/bambulab/BambuStudio" },
         { "Boost",                                          "",      "http://www.boost.org" },
         { "Cereal",                                         "",      "http://uscilab.github.io/cereal" },
         { "CGAL",                                           "",      "https://www.cgal.org" },
@@ -127,11 +175,13 @@ void CopyrightsDialog::fill_entries()
         { "Nanosvg",                                        "",      "https://github.com/memononen/nanosvg" },
         { "nlohmann/json",                                  "",      "https://json.nlohmann.me" },
         { "Qhull",                                          "",      "http://qhull.org" },
+        { "OrcaSlicer",                                     "",      "https://github.com/OrcaSlicer/OrcaSlicer" },
         { "Open Cascade",                                   "",      "https://www.opencascade.com" },
         { "OpenGL",                                         "",      "https://www.opengl.org" },
         { "PoEdit",                                         "",      "https://poedit.net" },
         { "PrusaSlicer",                                    "",      "https://www.prusa3d.com" },
         { "Real-Time DXT1/DXT5 C compression library",      "",      "https://github.com/Cyan4973/RygsDXTc" },
+        { "Slic3r",                                         "",      "https://github.com/Slic3r/Slic3r" },
         { "SemVer",                                         "",      "https://semver.org" },
         { "Shinyprofiler",                                  "",      "https://code.google.com/p/shinyprofiler" },
         { "SuperSlicer",                                    "",      "https://github.com/supermerill/SuperSlicer" },
@@ -156,6 +206,12 @@ wxString CopyrightsDialog::get_html_text()
         "<html>"
             "<body bgcolor= %s link= %s>"
             "<font color=%s>"
+                "<font size=\"5\">Multfila Studio</font><br/>"
+                "<font size=\"3\">%s</font><br/><br/>"
+                "<font size=\"3\">%s</font><br/>"
+                "<font size=\"3\">%s <a href=\"%s\">%s</a></font><br/>"
+                "<font size=\"3\">%s</font><br/>"
+                "<br /><br />"
                 "<font size=\"5\">%s</font><br/>"
                 "<font size=\"5\">%s</font>"
                 "<a href=\"%s\">%s.</a><br/>"
@@ -166,6 +222,10 @@ wxString CopyrightsDialog::get_html_text()
                 "<br />"
                 "<font size=\"3\">",
          bgr_clr_str, text_clr_str, text_clr_str,
+        multfila_credits_text(),
+        multfila_modified_notice(),
+        wxString::FromUTF8("Projeto original:"), s_orcaslicer_url, s_orcaslicer_url,
+        wxString::FromUTF8("Modificações &copy; 2026 Multfila — GNU AGPL-3.0"),
         _L("License"),
         _L("Orca Slicer is licensed under "),
         "https://www.gnu.org/licenses/agpl-3.0.html",_L("GNU Affero General Public License, version 3"),
@@ -263,8 +323,13 @@ AboutDialog::AboutDialog()
         // _build_string_font.SetStyle(wxFONTSTYLE_ITALIC);
 
         vesizer->Add(0, 0, 1, wxEXPAND, FromDIP(5));
-        auto          version_string = std::string(SoftFever_VERSION); // _L("Orca Slicer ") + " " + std::string(SoftFever_VERSION);
+        auto          version_string = std::string(MULTFILA_ABOUT_VERSION); // _L("Orca Slicer ") + " " + std::string(SoftFever_VERSION);
         wxStaticText* version = new wxStaticText(this, wxID_ANY, version_string.c_str(), wxDefaultPosition, wxDefaultSize);
+        wxStaticText* based_on = new wxStaticText(this, wxID_ANY,
+            wxString::FromUTF8("Multfila Studio · baseado no OrcaSlicer " MULTFILA_UPSTREAM_VERSION), wxDefaultPosition, wxDefaultSize);
+        based_on->SetFont(_build_string_font);
+        based_on->SetForegroundColour(wxColour("#949494"));
+        based_on->SetBackgroundColour(wxColour("#FFFFFF"));
         // TRN %s is the commit the application was built from
         wxStaticText* credits_string = new wxStaticText(this, wxID_ANY, wxString::Format(_L("Build %s"), build_commit_label), wxDefaultPosition, wxDefaultSize);
         credits_string->SetFont(_build_string_font);
@@ -278,6 +343,8 @@ AboutDialog::AboutDialog()
 
         vesizer->Add(version, 0, wxRIGHT | wxALIGN_RIGHT, FromDIP(20));
         vesizer->AddSpacer(FromDIP(5));
+        vesizer->Add(based_on, 0, wxRIGHT | wxALIGN_RIGHT, FromDIP(20));
+        vesizer->AddSpacer(FromDIP(2));
         vesizer->Add(credits_string, 0, wxRIGHT | wxALIGN_RIGHT, FromDIP(20));
         vesizer->Add(0, 0, 1, wxEXPAND, FromDIP(5));
     }
@@ -287,6 +354,8 @@ AboutDialog::AboutDialog()
     text_sizer_horiz->Add( 0, 0, 0, wxLEFT, FromDIP(20));
 
     std::vector<wxString> text_list;
+    text_list.push_back(multfila_credits_text());
+    text_list.push_back(multfila_modified_notice());
     text_list.push_back(_L("Open-source slicing stands on a tradition of collaboration and attribution. Slic3r, created by Alessandro Ranellucci and the RepRap community, laid the foundation. PrusaSlicer by Prusa Research built on that work, Bambu Studio forked from PrusaSlicer, and SuperSlicer extended it with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before."));
     text_list.push_back(_L("OrcaSlicer began in that same spirit, drawing from PrusaSlicer, BambuStudio, SuperSlicer, and CuraSlicer. But it has since grown far beyond its origins — introducing advanced calibration tools, precise wall and seam control and hundreds of other features."));
     text_list.push_back(_L("Today, OrcaSlicer is the most widely used and actively developed open-source slicer in the 3D printing community. Many of its innovations have been adopted by other slicers, making it a driving force for the entire industry."));
@@ -337,6 +406,11 @@ AboutDialog::AboutDialog()
 
     copyright_ver_sizer->Add(html_text, 0, wxALL , 0);
 
+    wxStaticText *multfila_copyright = new wxStaticText(this, wxID_ANY,
+        wxString::FromUTF8("Modificações © 2026 Multfila — licença GNU AGPL-3.0"), wxDefaultPosition, wxDefaultSize);
+    multfila_copyright->SetForegroundColour(wxColour(107, 107, 107));
+    copyright_ver_sizer->Add(multfila_copyright, 0, wxTOP, FromDIP(2));
+
     m_html = new wxHtmlWindow(this, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxHW_SCROLLBAR_NEVER /*NEVER*/);
       {
           wxFont font = get_default_font(this);
@@ -347,14 +421,17 @@ AboutDialog::AboutDialog()
           m_html->SetBorders(2);
           wxColour   bgr_clr = GetBackgroundColour();
           const auto bgr_clr_str = encode_color(ColorRGB(bgr_clr.Red(), bgr_clr.Green(), bgr_clr.Blue()));
+          // Multfila source (AGPL-3.0 source availability) and upstream OrcaSlicer credit link.
           const auto text = from_u8(
-              (boost::format(
               "<html>"
               "<body bgcolor= \"" + bgr_clr_str + "\" >"
-              "<p style=\"text-align:left\"><a style=\"color:#009789\" href=\"https://www.orcaslicer.com\">https://www.orcaslicer.com</ a></p>"
+              "<p style=\"text-align:left\">"
+              "<a style=\"color:#3B9C32\" href=\"" + std::string(s_multfila_source_url) + "\">github.com/leoaalvsufg/MultfilaStudio</a>"
+              " &middot; "
+              "<a style=\"color:#3B9C32\" href=\"https://www.orcaslicer.com\">https://www.orcaslicer.com</a>"
+              "</p>"
               "</body>"
-              "</html>")
-            ).str());
+              "</html>");
           m_html->SetPage(text);
           copyright_ver_sizer->Add(m_html, 0, wxEXPAND, 0);
           m_html->Bind(wxEVT_HTML_LINK_CLICKED, &AboutDialog::onLinkClicked, this);

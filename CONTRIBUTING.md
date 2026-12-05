@@ -1,4 +1,25 @@
-# Contributing to OrcaSlicer
+# Contribuindo com o Multfila Studio
+
+O Multfila Studio é uma versão modificada do [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer), mantida pela
+Multfila em <https://github.com/leoaalvsufg/MultfilaStudio>.
+
+- **Problemas e sugestões do Multfila Studio** (perfis Multfila, marca, instaladores, assistente de configuração):
+  abra uma issue ou PR [neste repositório](https://github.com/leoaalvsufg/MultfilaStudio/issues).
+- **Melhorias gerais do fatiador** que não sejam específicas da Multfila: prefira contribuir diretamente no
+  [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer), seguindo o guia upstream abaixo. Assim toda a comunidade
+  se beneficia, e as mudanças chegam ao Multfila Studio nas próximas sincronizações.
+- Não abra issues ou PRs no projeto OrcaSlicer sobre o Multfila Studio.
+- Ao contribuir, você concorda que sua contribuição é licenciada sob a GNU AGPL-3.0, como o restante do projeto.
+- Não renomeie identificadores internos, chaves de configuração `orca_*`, `OrcaFilamentLibrary` ou o fornecedor
+  "OrcaSlicer" em perfis e arquivos 3MF: eles garantem compatibilidade com projetos e perfis existentes.
+  Veja [NOTICE-MULTFILA.md](NOTICE-MULTFILA.md).
+
+*Multfila Studio is a modified version of OrcaSlicer. Report Multfila-specific issues in this repository; send
+general slicer improvements upstream to OrcaSlicer. The upstream contribution guide follows.*
+
+---
+
+## Contributing to OrcaSlicer (upstream)
 
 Thanks for wanting to help! OrcaSlicer is built by volunteers.
 

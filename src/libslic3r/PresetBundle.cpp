@@ -187,7 +187,21 @@ static std::vector<std::string> s_project_options_published{"wipe_tower_x", "wip
 const char *PresetBundle::ORCA_DEFAULT_BUNDLE = "Custom";
 const char *PresetBundle::ORCA_DEFAULT_PRINTER_MODEL = "MyKlipper 0.4 nozzle";
 const char *PresetBundle::ORCA_DEFAULT_PRINTER_VARIANT = "0.4";
-const char *PresetBundle::ORCA_DEFAULT_FILAMENT = "Generic PLA @System";
+// Multfila Studio: the brand PLA is the filament preferred for a newly added printer. It lives in the bundled
+// filament library and is compatible with every printer; where it is not installed or not compatible, the
+// printer's own default_filament_profile is used as before.
+const char *PresetBundle::ORCA_DEFAULT_FILAMENT = "Multfila PLA @System";
+// Multfila Studio: the brand filaments of the bundled filament library, installed by default with any printer.
+static const char *const MULTFILA_DEFAULT_FILAMENTS[] = {
+    "Multfila PLA @System",
+    "Multfila PLA Matte @System",
+    "Multfila PLA Silk @System",
+    "Multfila PLA Woody @System",
+    "Multfila PLA Galaxy @System",
+    "Multfila PETG @System",
+    "Multfila ABS @System",
+    "Multfila TPU 95A @System"
+};
 const char *PresetBundle::ORCA_FILAMENT_LIBRARY = "OrcaFilamentLibrary";
 const char *PresetBundle::ORCA_DEFAULT_FILAMENT_PLACEHOLDER = "Default Filament";
 
@@ -3798,6 +3812,13 @@ void PresetBundle::load_installed_filaments(AppConfig &config)
                     if (filament && filament->is_system)
                         compatible_filaments.insert(filament);
                 }
+                // Multfila Studio: the brand filaments are installed together with the printer's default materials.
+                for (const char *multfila_filament : MULTFILA_DEFAULT_FILAMENTS)
+                {
+                    Preset* filament = filaments.find_preset(multfila_filament, false, true);
+                    if (filament && filament->is_system)
+                        compatible_filaments.insert(filament);
+                }
                 //const PresetWithVendorProfile printer_with_vendor_profile = printers.get_preset_with_vendor_profile(printer);
                 //for (const Preset &filament : filaments)
                 //  if (filament.is_system && is_compatible_with_printer(filaments.get_preset_with_vendor_profile(filament), printer_with_vendor_profile))
@@ -3943,7 +3964,7 @@ void PresetBundle::update_selections(AppConfig &config)
     if (!f_colors.empty()) {
         boost::algorithm::split(filament_colors, f_colors, boost::algorithm::is_any_of(","));
     }
-    filament_colors.resize(filament_presets.size(), "#26A69A");
+    filament_colors.resize(filament_presets.size(), "#3B9C32"); // Multfila: default filament swatch uses the brand green
     project_config.option<ConfigOptionStrings>("filament_colour")->values = filament_colors;
 
     std::vector<std::string> multi_filament_colors;
@@ -4076,6 +4097,14 @@ void PresetBundle::load_selections(AppConfig &config, const PresetPreferences& p
             }
             // If not visible, keep the default ORCA_DEFAULT_FILAMENT_PLACEHOLDER which will be resolved later
         }
+
+        // Multfila Studio: a printer newly installed by the setup wizard starts with the brand filament when it is
+        // installed. update_compatible() below replaces it with the printer's own default if it is not compatible.
+        if (preferred_printer != initial_printer) {
+            const Preset* brand_preset = this->filaments.find_preset(ORCA_DEFAULT_FILAMENT, false);
+            if (brand_preset && brand_preset->is_visible)
+                initial_filament_profile_name = ORCA_DEFAULT_FILAMENT;
+        }
     }
 
     // Selects the profile, leaves it to -1 if the initial profile name is empty or if it was not found.
@@ -4106,7 +4135,7 @@ void PresetBundle::load_selections(AppConfig &config, const PresetPreferences& p
     if (!f_colors.empty()) {
         boost::algorithm::split(filament_colors, f_colors, boost::algorithm::is_any_of(","));
     }
-    filament_colors.resize(filament_presets.size(), "#26A69A");
+    filament_colors.resize(filament_presets.size(), "#3B9C32"); // Multfila: default filament swatch uses the brand green
     project_config.option<ConfigOptionStrings>("filament_colour")->values = filament_colors;
 
     std::vector<std::string> multi_filament_colors;
@@ -8825,7 +8854,8 @@ void PresetBundle::update_compatible(PresetSelectCompatibleType select_other_pri
         PreferedFilamentsProfileMatch(const Preset *preset, const std::vector<std::string> &prefered_names) :
             m_prefered_alias(preset ? preset->alias : std::string()),
             m_prefered_filament_type(preset ? preset->config.opt_string("filament_type", 0) : std::string("PLA")), // BBS: default choose PLA
-            m_prefered_names(prefered_names)
+            m_prefered_names(prefered_names),
+            m_no_previous_filament(preset == nullptr)
             {}
 
         int operator()(const Preset &preset) const
@@ -8835,6 +8865,11 @@ void PresetBundle::update_compatible(PresetSelectCompatibleType select_other_pri
                 return 0;
             if (! m_prefered_alias.empty() && m_prefered_alias == preset.alias)
                 // Matching an alias, always take this preset with priority.
+                return std::numeric_limits<int>::max();
+            // Multfila Studio: a printer without a remembered filament (selected for the first time) gets the brand
+            // filament. Only visible and compatible presets are rated here, so the printer's own defaults still apply
+            // when the brand filament is not installed or not compatible.
+            if (m_no_previous_filament && preset.name == PresetBundle::ORCA_DEFAULT_FILAMENT)
                 return std::numeric_limits<int>::max();
             int match_quality = (std::find(m_prefered_names.begin(), m_prefered_names.end(), preset.name) != m_prefered_names.end()) + 1;
             if (! m_prefered_filament_type.empty() && m_prefered_filament_type == preset.config.opt_string("filament_type", 0))
@@ -8846,6 +8881,7 @@ void PresetBundle::update_compatible(PresetSelectCompatibleType select_other_pri
         const std::string               m_prefered_alias;
         const std::string               m_prefered_filament_type;
         const std::vector<std::string> &m_prefered_names;
+        const bool                      m_no_previous_filament;
     };
 
     BOOST_LOG_TRIVIAL(info) << boost::format("update_compatibility for all presets enter, select_other_print_if_incompatible %1%, select_other_filament_if_incompatible %2%")%(int)select_other_print_if_incompatible %(int)select_other_filament_if_incompatible;

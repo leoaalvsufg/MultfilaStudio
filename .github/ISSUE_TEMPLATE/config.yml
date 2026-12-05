@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Community Support (Discord channel)
-    url: https://discord.gg/P4VE9UY9gJ
-    about: Please ask and answer support "how do I?"questions here.
-  - name: Discussion Forum
+  - name: Multfila
+    url: https://multfila.com.br
+    about: Dúvidas sobre os filamentos e perfis Multfila / questions about Multfila filaments and profiles.
+  - name: OrcaSlicer (upstream)
     url: https://github.com/OrcaSlicer/OrcaSlicer/discussions
-    about: Please raise ideas and feature suggestions here.
+    about: Multfila Studio is based on OrcaSlicer by SoftFever and contributors. Slicing-engine ideas that are not Multfila-specific belong upstream.

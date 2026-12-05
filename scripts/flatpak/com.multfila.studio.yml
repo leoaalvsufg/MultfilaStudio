@@ -1,4 +1,6 @@
-app-id: com.orcaslicer.OrcaSlicer
+# Multfila Studio, based on OrcaSlicer by SoftFever and contributors (AGPL-3.0).
+# The id matches MULTFILA_APP_ID in version.inc, which names the installed .desktop file.
+app-id: com.multfila.studio
 runtime: org.gnome.Platform
 runtime-version: "50"
 sdk: org.gnome.Sdk
@@ -6,7 +8,7 @@ sdk-extensions:
   - org.freedesktop.Sdk.Extension.llvm21
 command: entrypoint
 separate-locales: true
-rename-icon: OrcaSlicer
+rename-icon: MultfilaStudio
 build-options:
   append-path: /usr/lib/sdk/llvm21/bin
   prepend-ld-library-path: /usr/lib/sdk/llvm21/lib
@@ -32,7 +34,7 @@ finish-args:
   - --filesystem=/run/spnav.sock:ro
   # Allow read-only access to OrcaSlicer's legacy config and cache directories (if they exist) for migration purposes.
   - --filesystem=~/.var/app/io.github.softfever.OrcaSlicer:ro
-  # Allow OrcaSlicer to own and talk to instance-check D-Bus names (InstanceCheck.cpp)
+  # Instance-check D-Bus names. InstanceCheck.cpp keeps the upstream names, so they stay as they are.
   - --talk-name=com.orcaslicer.OrcaSlicer.InstanceCheck.*
   - --own-name=com.orcaslicer.OrcaSlicer.InstanceCheck.*
   - --system-talk-name=org.freedesktop.UDisks2
@@ -420,13 +422,14 @@ modules:
     post-install:
 
       - | # Desktop integration files
-        install -Dm644 -t /app/share/icons/hicolor/scalable/apps/ resources/images/OrcaSlicer.svg
+        install -Dm644 resources/images/OrcaSlicer.svg /app/share/icons/hicolor/scalable/apps/MultfilaStudio.svg
         install -Dm644 ${FLATPAK_ID}.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml
         desktop-file-edit --set-key=Exec --set-value="entrypoint %U" /app/share/applications/${FLATPAK_ID}.desktop
         install -Dm755 entrypoint /app/bin
         install -Dm755 umount /app/bin
 
       - install -Dm644 LICENSE.txt /app/share/licenses/${FLATPAK_ID}/LICENSE.txt
+      - install -Dm644 NOTICE-MULTFILA.md /app/share/licenses/${FLATPAK_ID}/NOTICE-MULTFILA.md
 
       - | # Install fonts into fontconfig-scanned directory so Pango finds them
         # before initialization (avoids ensure_faces crash from AddPrivateFont)
@@ -460,6 +463,8 @@ modules:
       - type: file
         path: ../../LICENSE.txt
       - type: file
+        path: ../../NOTICE-MULTFILA.md
+      - type: file
         path: ../../version.inc
       - type: file
         path: ../run_gettext.sh
@@ -473,7 +478,7 @@ modules:
 
       # AppData metainfo for GNOME Software & Co.
       - type: file
-        path: com.orcaslicer.OrcaSlicer.metainfo.xml
+        path: com.multfila.studio.metainfo.xml
 
       # Startup script
       - type: file

@@ -1,14 +1,24 @@
 name: Check profiles
 on:
-  # approve_pr_checks.yml approves these runs for first-time contributors and finds this
-  # workflow by its file name.
-  pull_request:
-    # release/* is included because pr-merge-bot.yml lets delegates merge into
-    # it, and it gates on this workflow's result. Without it a delegated merge
-    # into a release branch would run no profile validation at all.
+  push:
     branches:
-    - main
-    - release/*
+    - multfila-studio
+    paths:
+    - 'resources/profiles/**'
+    # orca_profile_tool.py also validates resources/printers/bambu_filament_ids.json, and
+    # both it and its tests live in scripts/, so a PR touching only those must still run
+    # this workflow.
+    - 'resources/printers/**'
+    - 'resources/info/legacy_compatible_printers.json'
+    - 'scripts/**'
+    # orca_profile_tool.py reads the variant key sets from PrintConfig.cpp, and its
+    # tests the obsolete keys, so a PR changing either must be checked against the profiles.
+    - 'src/libslic3r/PrintConfig.cpp'
+    - ".github/workflows/check_profiles.yml"
+
+  pull_request:
+    branches:
+    - multfila-studio
     paths:
     - 'resources/profiles/**'
     # orca_profile_tool.py also validates resources/printers/bambu_filament_ids.json, and
@@ -35,12 +45,9 @@ permissions:
 
 jobs:
   check_profiles:
-    # This job name is the check-run name pr-merge-bot.yml requires before a
-    # delegated merge. Renaming it silently disables that gate.
     name: Check profiles
     runs-on: ubuntu-24.04
-    # approve_pr_checks.yml starts first-time contributors' runs without a maintainer looking
-    # at the pull request first. A run takes 2-6 minutes; this bounds a runaway one.
+    # A run takes 2-6 minutes; this bounds a runaway one.
     timeout-minutes: 30
     steps:
       - name: Checkout repository
@@ -90,7 +97,9 @@ jobs:
         run: |
           set -o pipefail
           base="${{ runner.temp }}/v2.4.2"
-          git fetch --no-tags --depth=1 origin refs/tags/v2.4.2:refs/tags/v2.4.2
+          # A fork may not carry upstream tags; fall back to the OrcaSlicer repository.
+          git fetch --no-tags --depth=1 origin refs/tags/v2.4.2:refs/tags/v2.4.2 ||
+            git fetch --no-tags --depth=1 https://github.com/OrcaSlicer/OrcaSlicer.git refs/tags/v2.4.2:refs/tags/v2.4.2
           mkdir -p "$base"
           git archive v2.4.2 resources/profiles | tar -x -C "$base"
           python3 ./scripts/orca_profile_tool.py legacy-compat --base "$base/resources/profiles" --check 2>&1 | tee ${{ runner.temp }}/legacy_compat.log

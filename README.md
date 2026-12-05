@@ -1,32 +1,93 @@
 <div align="center">
 
 <picture>
-  <img alt="OrcaSlicer logo" src="resources/images/OrcaSlicer.png" width="15%" height="15%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/multfila-logo-white.png">
+  <img alt="Multfila" src="docs/images/multfila-logo.png" width="360">
 </picture>
 
-<a href="https://trendshift.io/repositories/15552" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15552" alt="OrcaSlicer%2FOrcaSlicer | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+# Multfila Studio
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/OrcaSlicer/OrcaSlicer)](https://github.com/OrcaSlicer/OrcaSlicer/stargazers) [![Build all](https://img.shields.io/github/actions/workflow/status/OrcaSlicer/OrcaSlicer/main_build_status.yml?label=Build%20all)](https://github.com/OrcaSlicer/OrcaSlicer/actions/workflows/build_all.yml)
+**O fatiador oficial da Multfila** · *The official Multfila slicer*
+
+Baseado no [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) (SoftFever e colaboradores) — licença AGPL-3.0  
+*Based on OrcaSlicer by SoftFever and contributors, AGPL-3.0*
+
+</div>
+
+## O que é
+
+O **Multfila Studio** é uma versão modificada do OrcaSlicer 2.5.3, mantida pela Multfila, fabricante brasileira de filamentos para impressão 3D. Ele mantém todos os recursos do OrcaSlicer e acrescenta:
+
+- **Perfis de filamento Multfila já incluídos** — PLA, PLA Matte, PLA Silk, PLA Woody, PLA Galaxy, PETG, ABS e TPU 95A aparecem para qualquer impressora. Nesta versão os valores são provisórios: partem dos perfis de referência equivalentes da biblioteca do OrcaSlicer e ainda serão calibrados com bobinas Multfila.
+- Identidade visual Multfila (nome, ícones e cores).
+- Assistente de configuração com os perfis Multfila como padrão.
+- Verificação de atualizações apontando para as versões do Multfila Studio.
+
+A lista completa de modificações em relação ao OrcaSlicer está em [NOTICE-MULTFILA.md](NOTICE-MULTFILA.md).
+
+## Download
+
+- **Versões estáveis:** [github.com/leoaalvsufg/MultfilaStudio/releases](https://github.com/leoaalvsufg/MultfilaStudio/releases)
+- **Builds de desenvolvimento:** artefatos das execuções em [GitHub Actions](https://github.com/leoaalvsufg/MultfilaStudio/actions) (é necessário estar logado no GitHub para baixar artefatos).
+
+No macOS, se o sistema bloquear a abertura de uma build não assinada, use o botão direito > **Abrir**, ou `xattr -dr com.apple.quarantine "/Applications/Multfila Studio.app"`.
+
+## Como compilar
+
+O processo de compilação é o mesmo do OrcaSlicer. Siga as instruções oficiais do upstream: [OrcaSlicer Wiki — How to build](https://www.orcaslicer.com/wiki/how_to_build). As builds oficiais do Multfila Studio são geradas pelos workflows do GitHub Actions deste repositório.
+
+## Créditos e licença
+
+O Multfila Studio só existe graças ao trabalho do **OrcaSlicer**, de SoftFever e colaboradores, que por sua vez é baseado no **Bambu Studio** (Bambu Lab), no **PrusaSlicer** (Prusa Research) e no **Slic3r** (Alessandro Ranellucci e a comunidade RepRap). Todos os avisos de direitos autorais originais foram preservados.
+
+- Projeto original: <https://github.com/OrcaSlicer/OrcaSlicer> · <https://www.orcaslicer.com>
+- Licença: GNU Affero General Public License, versão 3 — veja [LICENSE.txt](LICENSE.txt).
+- Código-fonte completo do Multfila Studio: <https://github.com/leoaalvsufg/MultfilaStudio>
+- Modificações © 2026 Multfila, distribuídas sob a mesma licença AGPL-3.0.
+
+## Marcas
+
+"OrcaSlicer" e o logotipo da orca pertencem aos seus respectivos autores. "Bambu Studio", "PrusaSlicer" e demais nomes citados pertencem a seus titulares. O Multfila Studio **não é afiliado, patrocinado nem endossado** pelo projeto OrcaSlicer ou por seus mantenedores. "Multfila" e o logotipo Multfila são marcas da Multfila. Problemas encontrados no Multfila Studio devem ser relatados [neste repositório](https://github.com/leoaalvsufg/MultfilaStudio/issues), não ao projeto OrcaSlicer.
+
+---
+
+## English
+
+**Multfila Studio** is a modified version of OrcaSlicer 2.5.3 maintained by Multfila, a Brazilian 3D-printing filament maker. It bundles ready-to-use Multfila filament profiles, Multfila branding and setup defaults. See [NOTICE-MULTFILA.md](NOTICE-MULTFILA.md) for the full list of changes.
+
+- Download: [Releases](https://github.com/leoaalvsufg/MultfilaStudio/releases) or [GitHub Actions artifacts](https://github.com/leoaalvsufg/MultfilaStudio/actions).
+- Build: follow the upstream [OrcaSlicer build guide](https://www.orcaslicer.com/wiki/how_to_build).
+- Based on [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) by SoftFever and contributors, itself derived from Bambu Studio, PrusaSlicer and Slic3r. Licensed under the GNU AGPL-3.0 ([LICENSE.txt](LICENSE.txt)). Modifications © 2026 Multfila, AGPL-3.0.
+- Trademarks: the OrcaSlicer name and logo belong to their owners. Multfila Studio is not affiliated with or endorsed by the OrcaSlicer project. Please report Multfila Studio issues [here](https://github.com/leoaalvsufg/MultfilaStudio/issues), not upstream.
+
+---
+
+# Sobre o OrcaSlicer (upstream)
+
+> O conteúdo abaixo é o README original do OrcaSlicer, mantido para referência e crédito. Links de download, comunidade e patrocínio abaixo se referem ao projeto OrcaSlicer, não ao Multfila Studio.  
+> *The content below is the original OrcaSlicer README, kept for reference and credit. Download, community and sponsorship links below refer to the OrcaSlicer project, not to Multfila Studio.*
+
+<div align="center">
 
 OrcaSlicer: an open source Next-Gen Slicing Software for Precision 3D Prints.  
 Optimize your prints with ultra-fast slicing, intelligent support generation, and seamless printer compatibility—engineered for perfection.
 
-# Official links and community
+## Official links and community
 
-#### Official Website:
+##### Official Website:
 
 <a href="https://www.orcaslicer.com/" style="font-size:2em;">OrcaSlicer.com</a>
 
-#### Github Repository:
+##### Github Repository:
 
 <a href="https://github.com/OrcaSlicer/OrcaSlicer"><img src="https://img.shields.io/badge/OrcaSlicer-181717?style=flat&logo=github&logoColor=white" width="200" alt="GitHub Logo"/> </a>
 
-#### Follow us:
+##### Follow us:
 
 <a href="https://twitter.com/real_OrcaSlicer"><img src="https://img.shields.io/badge/real__OrcaSlicer-000000?style=flat&logo=x&logoColor=white" width="200" alt="X Logo"/> </a>  
 <a href="https://www.youtube.com/@OfficialOrcaSlicer"><img src="https://img.shields.io/badge/OfficialOrcaSlicer-FF0000?style=flat&logo=youtube&logoColor=white" width="200" alt="YouTube Logo"/> </a>
 
-#### Join our Discord community:
+##### Join our Discord community:
 
 <a href="https://discord.gg/P4VE9UY9gJ"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=fff" width="200" alt="discord logo"/> </a>
 
@@ -46,7 +107,7 @@ If you come across any of these in search results, please <b>report them</b> as 
 
 </div>
 
-# Main features
+## Main features
 
 - **[Advanced Calibration Tools](https://www.orcaslicer.com/wiki/calibration_guide)**  
   Comprehensive suite: temperature towers, flow rate, retraction & more for optimal performance.
@@ -74,29 +135,29 @@ If you come across any of these in search results, please <b>report them</b> as 
   Print copies or mirror images of a part on every carriage of an IDEX or IQEX printer at once, with the mode chosen per plate and nozzle clearance zones shown on the bed. Contributed by [Clifford (@cgarwood82)](https://github.com/cgarwood82).
 - Additional features can be found in the [change notes](https://github.com/OrcaSlicer/OrcaSlicer/releases/).
 
-# Wiki
+## Wiki
 
 The [wiki](https://www.orcaslicer.com/wiki) aims to provide a detailed explanation of the slicer settings, including how to maximize their use and how to calibrate and set up your printer.
 
 - **[Access the wiki here](https://www.orcaslicer.com/wiki)**
 - **[Contribute to the wiki](https://www.orcaslicer.com/wiki/how_to_wiki)**
 
-# Download
+## Download
 
-## Stable Release
+### Stable Release
 
 📥 **[Download the Latest Stable Release](https://github.com/OrcaSlicer/OrcaSlicer/releases/latest)**  
 Visit our GitHub Releases page for the latest stable version of OrcaSlicer, recommended for most users.  
 Windows and macOS release and nightly builds are code signed.
 
-## Nightly Builds
+### Nightly Builds
 
 🌙 **[Download the Latest Nightly Build](https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/nightly-builds)**  
 Explore the latest developments in OrcaSlicer with our nightly builds. Feedback on these versions is highly appreciated.
 
-# How to install
+## How to install
 
-## Windows
+### Windows
 
 Download the **Windows Installer exe** for your preferred version from the [releases page](https://github.com/OrcaSlicer/OrcaSlicer/releases). Both `x64` and `arm64` installers are published — pick the one matching your CPU.
 
@@ -113,17 +174,17 @@ Download the **Windows Installer exe** for your preferred version from the [rele
     - This file may already be available on your computer if you've installed visual studio.  Check the following location: `%VCINSTALLDIR%Redist\MSVC\v142`
     </details>
 
-### Microsoft Store
+#### Microsoft Store
 
 Install from the [Microsoft Store](https://apps.microsoft.com/detail/9mv6gl23xm59) when you prefer a Store-signed package (helps on Windows 11 Smart App Control).
 
-### Windows Package Manager
+#### Windows Package Manager
 
 ```shell
 winget install --id=SoftFever.OrcaSlicer -e
 ```
 
-## Mac
+### Mac
 
 1. Download the universal DMG, which runs on both Apple Silicon and Intel Macs.
 2. Drag OrcaSlicer.app to Application folder.
@@ -150,7 +211,7 @@ winget install --id=SoftFever.OrcaSlicer -e
             ![mac_security_setting](./SoftFever_doc/mac_security_setting.png)
     </details>
 
-### Homebrew Cask
+#### Homebrew Cask
 
 ```shell
 brew install --cask orcaslicer
@@ -158,9 +219,9 @@ brew install --cask orcaslicer
 
 The [Homebrew cask](https://formulae.brew.sh/cask/orcaslicer) installs the official macOS DMG from [GitHub Releases](https://github.com/OrcaSlicer/OrcaSlicer/releases).
 
-## Linux
+### Linux
 
-### Flathub (Recommended)
+#### Flathub (Recommended)
 
 OrcaSlicer is available through FlatHub:
 
@@ -175,7 +236,7 @@ flatpak run com.orcaslicer.OrcaSlicer
 
 It can also be installed through graphical software managers (KDE Discover, GNOME Software, etc.) when Flathub is enabled. Search for **OrcaSlicer** in your software center.
 
-### AppImage
+#### AppImage
 
 AppImages are published for both **x86_64** and **aarch64** (ARM64). Pick the file matching your CPU — the ARM64 build has `aarch64` in its name (e.g. `OrcaSlicer_Linux_AppImage_Ubuntu2404_aarch64_*.AppImage`).
 
@@ -185,13 +246,13 @@ AppImages are published for both **x86_64** and **aarch64** (ARM64). Pick the fi
  3. If you run into trouble executing it, try this command in the terminal:
     `chmod +x /path_to_appimage/OrcaSlicer_Linux.AppImage`
 
-# How to Compile
+## How to Compile
 
 All updated build instructions for Windows, macOS, and Linux are now available on the official [OrcaSlicer Wiki - How to build](https://www.orcaslicer.com/wiki/how_to_build) page.
 
 Please refer to the wiki to ensure you're following the latest and most accurate steps for your platform.
 
-# Klipper Note
+## Klipper Note
 
 If you're running Klipper, it's recommended to add the following configuration to your `printer.cfg` file.
 
@@ -204,13 +265,13 @@ If you're running Klipper, it's recommended to add the following configuration t
 resolution: 0.1
 ```
 
-# Supports
+## Supports
 
 **OrcaSlicer** is an open-source project, and we're deeply grateful to all our sponsors and backers.  
 Their generous support helps fund filaments and other essential 3D printing materials for the project.  
 Thank you! :)
 
-## Sponsors
+### Sponsors
 
 <table>
 <tr>
@@ -227,17 +288,17 @@ Thank you! :)
 </tr>
 </table>
 
-## Backers:
+### Backers:
 
 **Ko-fi supporters** ☕: [Backers list](https://github.com/user-attachments/files/16147016/Supporters_638561417699952499.csv)
 
-## Support the project
+### Support the project
 
 <a href="https://github.com/sponsors/SoftFever"><img src="https://img.shields.io/badge/GitHub%20Sponsors-30363D?style=flat&logo=GitHub-Sponsors&logoColor=EA4AAA" height="50"></a>  
 <a href="https://ko-fi.com/G2G5IP3CP"><img src="https://img.shields.io/badge/Support_me_on_Ko--fi-FF5E5B?style=flat&logo=ko-fi&logoColor=white" height="50"></a>  
 <a href="https://paypal.me/softfever3d"><img src="https://img.shields.io/badge/PayPal-003087?style=flat&logo=paypal&logoColor=fff" height="50"></a>
 
-## Some Background
+### Some Background
 
 Open-source slicing has always been built on a tradition of collaboration and attribution. [Slic3r](https://github.com/Slic3r/Slic3r), created by Alessandro Ranellucci and the RepRap community, laid the foundation. [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) by Prusa Research built on Slic3r and acknowledged that heritage. [Bambu Studio](https://github.com/bambulab/BambuStudio) in turn forked from PrusaSlicer, and [SuperSlicer](https://github.com/supermerill/SuperSlicer) by @supermerill extended PrusaSlicer with community-driven enhancements. Each project carried the work of its predecessors forward, crediting those who came before.
 
@@ -245,7 +306,7 @@ OrcaSlicer began in that same spirit, drawing from BambuStudio, PrusaSlicer, and
 
 The OrcaSlicer logo was designed by community member [Justin Levine](https://github.com/jal-co).
 
-# License
+## License
 
 - **OrcaSlicer** is licensed under the GNU Affero General Public License, version 3.
 - The **GNU Affero General Public License**, version 3 ensures that if you use any part of this software in any way (even behind a web server), your software must be released under the same license.

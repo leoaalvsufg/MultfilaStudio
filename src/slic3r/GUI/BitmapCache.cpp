@@ -340,8 +340,11 @@ wxBitmap* BitmapCache::load_svg(const std::string &bitmap_name, unsigned target_
 
     // map of color replaces
     std::map<std::string, std::string> replaces;
-    replaces["\"#0x00AE42\""] = "\"#009688\"";
-    replaces["\"#00FF00\""] = "\"#52c7b8\"";
+    replaces["\"#0x00AE42\""] = "\"#3B9C32\"";
+    replaces["\"#00FF00\""] = "\"#66B85E\"";
+    // Multfila: icons may still carry the upstream Orca accent (#009688); render it with the Multfila primary color.
+    replaces["\"#009688\""] = "\"#3B9C32\"";
+    replaces["#009688"] = "#3B9C32";
     if (dark_mode) {
         replaces["\"#262E30\""] = "\"#EFEFF0\"";
         replaces["\"#323A3D\""] = "\"#B3B3B5\"";
@@ -351,7 +354,8 @@ wxBitmap* BitmapCache::load_svg(const std::string &bitmap_name, unsigned target_
         replaces["\"#6B6B6B\""] = "\"#818182\"";
         replaces["\"#909090\""] = "\"#FFFFFF\"";
         replaces["\"#00FF00\""] = "\"#FF0000\"";
-        replaces["\"#009688\""] = "\"#00675b\"";
+        replaces["\"#009688\""] = "\"#3FAB35\""; // Multfila dark-mode accent
+        replaces["\"#3B9C32\""] = "\"#3FAB35\"";
         replaces["\"#F1F1F1\""] = "\"#36363B\"";
         replaces["#DBDBDB"] = "#4A4A51"; // ORCA border color
         replaces["#F0F0F1"] = "#333337"; // ORCA disabled background color
@@ -360,11 +364,15 @@ wxBitmap* BitmapCache::load_svg(const std::string &bitmap_name, unsigned target_
         replaces["#949494"] = "#7C8282"; // ORCA replace icon line color for light theme
     }
 
-    if (strstr(bitmap_name.c_str(), "toggle_on") != NULL && dark_mode) // ORCA only replace color of toggle button
-        replaces["#009688"] = "#00675b";
+    if (strstr(bitmap_name.c_str(), "toggle_on") != NULL && dark_mode) { // ORCA only replace color of toggle button
+        replaces["#009688"] = "#3FAB35";
+        replaces["#3B9C32"] = "#3FAB35";
+    }
 
-    if (!new_color.empty())
+    if (!new_color.empty()) {
         replaces["\"#009688\""] = "\"" + new_color + "\"";
+        replaces["\"#3B9C32\""] = "\"" + new_color + "\"";
+    }
 
      NSVGimage *image = nullptr;
     if (strstr(bitmap_name.c_str(), "printer_thumbnail") == NULL) {
@@ -583,10 +591,11 @@ bool BitmapCache::load_from_svg_file_change_color(const std::string &filename, u
     temp_color[7]             = '\0';
     unsigned int change_color = nsvg__parseColorHex(temp_color);
     change_color |= (unsigned int) (1.0f * 255) << 24; // opacity
-    unsigned int green_color = 0xFF889600; // #009688
+    unsigned int green_color    = 0xFF889600; // #009688 (upstream Orca accent)
+    unsigned int multfila_color = 0xFF329C3B; // #3B9C32 (Multfila primary)
     for (NSVGshape* shape = image->shapes; shape != nullptr; shape = shape->next) {
         // find green color
-        if (shape->fill.color == green_color) {
+        if (shape->fill.color == green_color || shape->fill.color == multfila_color) {
             shape->fill.color = change_color;
         }
     }

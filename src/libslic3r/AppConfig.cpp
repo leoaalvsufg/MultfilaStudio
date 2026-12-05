@@ -58,8 +58,13 @@ using namespace nlohmann;
 
 namespace Slic3r {
 
-static const std::string VERSION_CHECK_URL = "https://check-version.orcaslicer.com/latest";
-static const std::string PROFILE_UPDATE_URL = "https://check-version.orcaslicer.com/profile";
+// Multfila Studio: releases are published on GitHub; the response is the GitHub "list releases" JSON,
+// which GUI_App::check_new_version_sf() parses (tag_name / prerelease / html_url / body).
+static const std::string VERSION_CHECK_URL = "https://api.github.com/repos/leoaalvsufg/MultfilaStudio/releases";
+// Multfila Studio: no over-the-air profile server by default. OrcaSlicer's profile server would replace the
+// bundled OrcaFilamentLibrary (which carries the Multfila filaments) with the upstream one. Profile updates
+// ship with application releases; "orca_updater_url" in the config file can still point to a compatible server.
+static const std::string PROFILE_UPDATE_URL = "";
 
 constexpr const char* CONFIG_ORCA_UPDATER_URL = "orca_updater_url";
 
@@ -501,7 +506,7 @@ void AppConfig::set_defaults()
 #endif
 
     if(get("check_stable_update_only").empty()) {
-        set_bool("check_stable_update_only", false);
+        set_bool("check_stable_update_only", true);
     }
 
     // Orca

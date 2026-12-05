@@ -1,4 +1,20 @@
-# Security Policy
+# Política de segurança — Multfila Studio
+
+O Multfila Studio é uma versão modificada do OrcaSlicer. Para problemas de segurança **no Multfila Studio** (builds
+distribuídas pela Multfila, perfis Multfila ou qualquer alteração listada em [NOTICE-MULTFILA.md](NOTICE-MULTFILA.md)),
+não abra uma issue pública: use o recurso de relato privado de vulnerabilidades do GitHub em
+<https://github.com/leoaalvsufg/MultfilaStudio/security/advisories/new>.
+
+Se a vulnerabilidade também existir no OrcaSlicer original, relate-a também aos mantenedores do OrcaSlicer, conforme
+a política upstream abaixo. Não envie relatos sobre o Multfila Studio aos mantenedores do OrcaSlicer.
+
+*Multfila Studio is a modified version of OrcaSlicer. Report security issues in Multfila Studio privately via
+GitHub private vulnerability reporting at the link above. If the issue also affects upstream OrcaSlicer, report it
+upstream as described below. Do not send Multfila Studio reports to the OrcaSlicer maintainers.*
+
+---
+
+## Política de segurança do OrcaSlicer (upstream)
 
 At OrcaSlicer, we are committed to maintaining the security of our ecosystem. Our policy is to ensure that we do not introduce vulnerabilities and that any security issues are addressed promptly and responsibly. We appreciate your help in improving the security of OrcaSlicer and thank you for your responsible disclosure.
 Reporting Security Bugs

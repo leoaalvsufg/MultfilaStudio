@@ -465,7 +465,7 @@ DesignPanel::DesignPanel(wxWindow* parent)
             b->SetBackgroundColour(b == m_active_tool_btn ? wxColour(0x52, 0xC7, 0xB8) : dp_ribbon_hover());
             b->Refresh(); e.Skip(); });
         b->Bind(wxEVT_LEAVE_WINDOW, [this, b](wxMouseEvent& e) {
-            b->SetBackgroundColour(b == m_active_tool_btn ? wxColour(0x00, 0x96, 0x88) : dp_ribbon_bg());
+            b->SetBackgroundColour(b == m_active_tool_btn ? wxColour(0x3B, 0x9C, 0x32) : dp_ribbon_bg());
             b->Refresh(); e.Skip(); });
         // Mark this tool active (teal) on press — a separate event from the
         // button's command handler, so it never swallows the click action.
@@ -4405,7 +4405,7 @@ DesignPanel::DesignPanel(wxWindow* parent)
     // over a wxGLCanvas is a platform argument (it is a native window on GTK and does not
     // reliably stack over GL), and the banner's job is to be unmissable, not to be clever.
     m_sketch_banner = new wxPanel(view_col, wxID_ANY);
-    m_sketch_banner->SetBackgroundColour(wxColour(0, 122, 116));   // Orca teal: not a plate colour
+    m_sketch_banner->SetBackgroundColour(wxColour(47, 138, 40));   // Multfila dark green (was Orca teal): not a plate colour
     m_sketch_banner_txt = new wxStaticText(m_sketch_banner, wxID_ANY, wxString());
     m_sketch_banner_txt->SetForegroundColour(*wxWHITE);
     {
@@ -4501,7 +4501,7 @@ void DesignPanel::set_active_tool_btn(ScalableButton* b)
     // Onshape-style: the active tool's button gets the Orca accent (teal); the
     // rest revert to the ribbon surface. nullptr clears the whole strip.
     m_active_tool_btn = b;
-    const wxColour bg = dp_ribbon_bg(), teal(0x00, 0x96, 0x88);
+    const wxColour bg = dp_ribbon_bg(), teal(0x3B, 0x9C, 0x32);
     for (auto* btn : m_tool_btns) {
         if (btn == nullptr) continue;
         btn->SetBackgroundColour(btn == b ? teal : bg);

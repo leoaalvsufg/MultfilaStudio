@@ -1,6 +1,6 @@
 {
 	"name": "OrcaFilamentLibrary",
-	"version": "02.04.00.26",
+	"version": "02.04.00.27",
 	"force_update": "0",
 	"description": "Orca Filament Library",
 	"filament_list": [
@@ -155,6 +155,10 @@
 		{
 			"name": "Generic ABS @System",
 			"sub_path": "filament/Generic ABS @System.json"
+		},
+		{
+			"name": "Multfila ABS @base",
+			"sub_path": "filament/Multfila/Multfila ABS @base.json"
 		},
 		{
 			"name": "NIT ABS @base",
@@ -625,6 +629,10 @@
 			"sub_path": "filament/JAYO/JAYO PETG @base.json"
 		},
 		{
+			"name": "Multfila PETG @base",
+			"sub_path": "filament/Multfila/Multfila PETG @base.json"
+		},
+		{
 			"name": "NIT PETG @base",
 			"sub_path": "filament/NIT/NIT PETG @base.json"
 		},
@@ -991,6 +999,26 @@
 		{
 			"name": "JAYO PLA Classic @base",
 			"sub_path": "filament/JAYO/JAYO PLA Classic @base.json"
+		},
+		{
+			"name": "Multfila PLA @base",
+			"sub_path": "filament/Multfila/Multfila PLA @base.json"
+		},
+		{
+			"name": "Multfila PLA Galaxy @base",
+			"sub_path": "filament/Multfila/Multfila PLA Galaxy @base.json"
+		},
+		{
+			"name": "Multfila PLA Matte @base",
+			"sub_path": "filament/Multfila/Multfila PLA Matte @base.json"
+		},
+		{
+			"name": "Multfila PLA Silk @base",
+			"sub_path": "filament/Multfila/Multfila PLA Silk @base.json"
+		},
+		{
+			"name": "Multfila PLA Woody @base",
+			"sub_path": "filament/Multfila/Multfila PLA Woody @base.json"
 		},
 		{
 			"name": "NIT PLA @base",
@@ -1397,6 +1425,10 @@
 			"sub_path": "filament/Generic TPU @System.json"
 		},
 		{
+			"name": "Multfila TPU 95A @base",
+			"sub_path": "filament/Multfila/Multfila TPU 95A @base.json"
+		},
+		{
 			"name": "Overture TPU @base",
 			"sub_path": "filament/Overture/Overture TPU @base.json"
 		},
@@ -1515,6 +1547,10 @@
 		{
 			"name": "Goofoo ABS @base",
 			"sub_path": "filament/Goofoo/Goofoo ABS @base.json"
+		},
+		{
+			"name": "Multfila ABS @System",
+			"sub_path": "filament/Multfila/Multfila ABS @System.json"
 		},
 		{
 			"name": "NIT ABS @System",
@@ -2407,6 +2443,10 @@
 		{
 			"name": "JAYO PETG @System",
 			"sub_path": "filament/JAYO/JAYO PETG @System.json"
+		},
+		{
+			"name": "Multfila PETG @System",
+			"sub_path": "filament/Multfila/Multfila PETG @System.json"
 		},
 		{
 			"name": "NIT PETG @System",
@@ -3517,6 +3557,26 @@
 			"sub_path": "filament/JAYO/JAYO PLA Classic @System.json"
 		},
 		{
+			"name": "Multfila PLA @System",
+			"sub_path": "filament/Multfila/Multfila PLA @System.json"
+		},
+		{
+			"name": "Multfila PLA Galaxy @System",
+			"sub_path": "filament/Multfila/Multfila PLA Galaxy @System.json"
+		},
+		{
+			"name": "Multfila PLA Matte @System",
+			"sub_path": "filament/Multfila/Multfila PLA Matte @System.json"
+		},
+		{
+			"name": "Multfila PLA Silk @System",
+			"sub_path": "filament/Multfila/Multfila PLA Silk @System.json"
+		},
+		{
+			"name": "Multfila PLA Woody @System",
+			"sub_path": "filament/Multfila/Multfila PLA Woody @System.json"
+		},
+		{
 			"name": "NIT PLA @System",
 			"sub_path": "filament/NIT/NIT PLA @System.json"
 		},
@@ -4579,6 +4639,10 @@
 		{
 			"name": "Goofoo 95A TPU @base",
 			"sub_path": "filament/Goofoo/Goofoo 95A TPU @base.json"
+		},
+		{
+			"name": "Multfila TPU 95A @System",
+			"sub_path": "filament/Multfila/Multfila TPU 95A @System.json"
 		},
 		{
 			"name": "Overture TPU @BBL A1",

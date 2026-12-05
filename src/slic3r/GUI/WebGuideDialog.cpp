@@ -95,8 +95,8 @@ static json guide_strings()
         {"loading", _u8L("Loading…")},
         // TRN Sidebar entry of the printer selection page for the group of custom (user-defined) printers.
         {"custom_vendor", _u8L_CONTEXT("Custom", "Printer vendor")},
-        {"welcome", _u8L("Welcome to Orca Slicer")},
-        {"setup_intro", _u8L("Orca Slicer will be set up in several steps. Let's start!")},
+        {"welcome", _u8L("Welcome to Multfila Studio")},
+        {"setup_intro", _u8L("Multfila Studio will be set up in several steps. Let's start!")},
         {"get_started", _u8L("Get Started")},
         {"login_region", _u8L("Please select your login region")},
         {"asia_pacific", _u8L("Asia-Pacific")},
@@ -149,8 +149,14 @@ static json guide_strings()
         {"enable_stealth_mode", _u8L("Enable Stealth Mode.")},
         {"proprietary_plugins", _u8L("Proprietary Plugins")},
         {"proprietary_plugins_desc", _u8L("Some printer vendors require proprietary plugins for communication with their printers. Please select the corresponding plugin if you use such printers.")},
-        {"proprietary_plugins_risk", _u8L("Please be aware that these plugins are not developed or maintained by OrcaSlicer. They should be used at your own discretion and risk.")},
+        {"proprietary_plugins_risk", _u8L("Please be aware that these plugins are not developed or maintained by Multfila Studio. They should be used at your own discretion and risk.")},
         {"install_bambu_plugin", _u8L("Install Bambu Network plug-in")},
+        // Multfila Studio pages (resources/web/include/multfila.js).
+        {"multfila_welcome", _u8L("Welcome to Multfila Studio")},
+        {"multfila_setup_intro", _u8L("Multfila Studio will be set up in several steps. Let's start!")},
+        // TRN Credit line of the setup wizard and home page. Keep both <a>...</a> pairs: the first links to OrcaSlicer, the second to the source code.
+        {"multfila_credit", _u8L("Multfila Studio is based on <a>OrcaSlicer</a> by SoftFever and contributors, licensed under AGPL-3.0. <a>Source code</a>")},
+        {"multfila_preselected", _u8L("Multfila filaments are pre-selected. You can add or remove any filament.")},
     };
 }
 
@@ -220,7 +226,7 @@ static wxString update_custom_filaments()
 }
 
 GuideFrame::GuideFrame(GUI_App *pGUI, long style)
-    : DPIDialog((wxWindow *) (pGUI->mainframe), wxID_ANY, "OrcaSlicer", wxDefaultPosition, wxDefaultSize, style),
+    : DPIDialog((wxWindow *) (pGUI->mainframe), wxID_ANY, SLIC3R_APP_NAME, wxDefaultPosition, wxDefaultSize, style),
 	m_appconfig_new()
 {
     SetBackgroundColour(*wxWHITE);
@@ -668,6 +674,16 @@ void GuideFrame::OnScriptMessage(wxWebViewEvent &evt)
                     }
                 }
             }
+
+            // Multfila Studio: the Multfila filaments fit every printer and are installed by default with any
+            // chosen printer. The filament page still has the last word (save_userguide_filaments).
+            if (!MSelected.empty()) {
+                for (auto it = m_ProfileJson["filament"].begin(); it != m_ProfileJson["filament"].end(); ++it) {
+                    const json& fila = it.value();
+                    if (fila.contains("vendor") && fila["vendor"].is_string() && fila["vendor"].get<std::string>() == "Multfila")
+                        m_ProfileJson["filament"][it.key()]["selected"] = 1;
+                }
+            }
         }
         else if (strCmd == "save_userguide_filaments") {
             //reset
@@ -810,6 +826,14 @@ void GuideFrame::OnScriptMessage(wxWebViewEvent &evt)
                 StealthMode = true;
             } else {
                 StealthMode = false;
+            }
+        }
+        else if (strCmd == "common_openurl") {
+            // Multfila Studio: credit and store links of the wizard open in the system browser; https only.
+            if (j.contains("url") && j["url"].is_string()) {
+                const std::string url = j["url"].get<std::string>();
+                if (boost::starts_with(url, "https://"))
+                    wxLaunchDefaultBrowser(wxString::FromUTF8(url));
             }
         }
     } catch (std::exception &e) {

@@ -6,6 +6,8 @@ function OnInit()
 {
 	//-----Official-----
     TranslatePage();
+    if (typeof MultfilaTranslate === "function")
+        MultfilaTranslate();
     let pluginTip = document.getElementById("NoPluginText");
     if (pluginTip)
         AppendTemplate(pluginTip, T("plugin_not_detected", "Bambu Network plug-in not detected. Click <a>here</a> to install it."),
@@ -370,7 +372,7 @@ function ShowRecentFileList( pList )
 		let btnPath  = isExist ? sPath : ""; // blank path will disable btn event
 		
 		let sBadge=sPublished? '<span class="FilePublishedBadge">'+T("published_badge", "PUB")+'</span>':'';
-		let sLogoBadge=sPublished? '<img class="FileLogoBadge" src="../../images/OrcaSlicer_gradient_circle.svg" alt="" />':'';
+		let sLogoBadge=sPublished? '<img class="FileLogoBadge" src="../image/multfila-app-icon.svg" alt="" />':'';
 
 		let TmpHtml='<div class="FileItem"  fpath="'+sPath+'"  >'+
 						'<a class="FileTip" title="'+sPath+'"></a>'+

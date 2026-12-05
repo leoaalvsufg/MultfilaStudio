@@ -6,6 +6,9 @@
 
 list_file="./localization/i18n/list.txt"
 pot_file="./localization/i18n/OrcaSlicer.pot"
+# The compiled catalog is named after the app key (wxLocale::AddCatalog(SLIC3R_APP_KEY)).
+mo_name=$(sed -n 's/^set(SLIC3R_APP_KEY "\([^"]*\)").*/\1/p' version.inc 2>/dev/null)
+[ -n "$mo_name" ] || mo_name="OrcaSlicer"
 filtered_list=""
 missing_list=""
 generated_root_dir=""
@@ -121,7 +124,7 @@ do
             fi
         fi
         mkdir -p "resources/i18n/${lang}"
-        if ! msgfmt --check-format --check-header -o "resources/i18n/${lang}/OrcaSlicer.mo" "$dir/OrcaSlicer_${lang}.po"; then
+        if ! msgfmt --check-format --check-header -o "resources/i18n/${lang}/${mo_name}.mo" "$dir/OrcaSlicer_${lang}.po"; then
             echo "Error encountered with msgfmt command for language ${lang}."
             exit 1  # Exit the script with an error status
         fi

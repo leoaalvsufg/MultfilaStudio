@@ -1,0 +1,17 @@
+{
+	"type": "filament",
+	"name": "Multfila TPU 95A @System",
+	"inherits": "Multfila TPU 95A @base",
+	"from": "system",
+	"setting_id": "XrnrV7vOx4D9Ax4V",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"3.2",
+		"3.2",
+		"3.2",
+		"3.2",
+		"3.2",
+		"3.2"
+	],
+	"compatible_printers": []
+}

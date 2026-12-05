@@ -1,0 +1,44 @@
+{
+	"type": "filament",
+	"name": "Multfila PLA Galaxy @base",
+	"inherits": "fdm_filament_pla",
+	"from": "system",
+	"filament_id": "OF7ISE8W",
+	"instantiation": "false",
+	"filament_vendor": [
+		"Multfila"
+	],
+	"filament_cost": [
+		"99.90"
+	],
+	"filament_density": [
+		"1.19"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.98",
+		"0.98",
+		"0.98",
+		"0.98",
+		"0.98",
+		"0.98"
+	],
+	"filament_max_volumetric_speed": [
+		"12",
+		"12",
+		"12",
+		"12",
+		"12",
+		"12"
+	],
+	"filament_type": [
+		"PLA"
+	]
+}

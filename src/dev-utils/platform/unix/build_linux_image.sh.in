@@ -185,6 +185,12 @@ echo -n "[9/9] Generating Linux app..."
     fi
 
     cp -Rf ../resources "$APPDIR/resources"
+    # License and the AGPL modification notice travel with the binaries.
+    for legal_file in LICENSE.txt NOTICE-MULTFILA.md; do
+        if [ -f "${REPO_ROOT}/${legal_file}" ]; then
+            cp -f "${REPO_ROOT}/${legal_file}" "$APPDIR/${legal_file}"
+        fi
+    done
 
     ORIGINAL_BINARY_LOCATION=""
     if [ -f "src/${CONFIG}/@SLIC3R_APP_CMD@" ]; then
@@ -457,7 +463,7 @@ echo -n "Creating Appimage for distribution..."
     chmod +x ../build_appimage.sh
     if ../build_appimage.sh; then
         popd > /dev/null
-        mv package_appimage/"@SLIC3R_APP_KEY@_Linux_V@SoftFever_VERSION@.AppImage" "@SLIC3R_APP_KEY@_Linux_V@SoftFever_VERSION@.AppImage"
+        mv package_appimage/"@SLIC3R_APP_KEY@_Linux_V@MULTFILA_VERSION@.AppImage" "@SLIC3R_APP_KEY@_Linux_V@MULTFILA_VERSION@.AppImage"
         rm -fR package_appimage
     else
         popd > /dev/null

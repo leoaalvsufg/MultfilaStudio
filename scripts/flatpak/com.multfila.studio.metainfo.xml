@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+    <id>com.multfila.studio</id>
+    <launchable type="desktop-id">com.multfila.studio.desktop</launchable>
+    <name>Multfila Studio</name>
+    <summary>The Multfila slicer, with ready-made Multfila filament profiles</summary>
+    <summary xml:lang="pt_BR">Fatiador da Multfila com os perfis de filamento Multfila</summary>
+    <developer id="com.multfila">
+        <name>Multfila</name>
+    </developer>
+    <url type="homepage">https://multfila.com.br</url>
+    <url type="vcs-browser">https://github.com/leoaalvsufg/MultfilaStudio</url>
+    <url type="bugtracker">https://github.com/leoaalvsufg/MultfilaStudio/issues</url>
+    <metadata_license>0BSD</metadata_license>
+    <project_license>AGPL-3.0-only</project_license>
+    <content_rating type="oars-1.1" />
+    <requires>
+        <display_length compare="gt">768</display_length>
+    </requires>
+    <recommends>
+        <control>keyboard</control>
+        <control>pointing</control>
+    </recommends>
+    <description>
+        <p>Multfila Studio is the slicer of Multfila, a Brazilian 3D printing filament maker.
+            It ships ready-made Multfila filament profiles.</p>
+        <p>Multfila Studio is based on OrcaSlicer by SoftFever and contributors, which is
+            itself derived from Bambu Studio, PrusaSlicer and Slic3r. It is free software
+            released under the GNU Affero General Public License v3.0.</p>
+        <p xml:lang="pt_BR">Multfila Studio é o fatiador da Multfila, fabricante brasileira de
+            filamentos para impressão 3D, com os perfis de filamento Multfila já configurados.</p>
+        <p xml:lang="pt_BR">Baseado no OrcaSlicer (SoftFever e colaboradores) — licença AGPL-3.0,
+            por sua vez derivado do Bambu Studio, do PrusaSlicer e do Slic3r.</p>
+    </description>
+    <branding>
+        <color type="primary" scheme_preference="light">#3B9C32</color>
+        <color type="primary" scheme_preference="dark">#2F8A28</color>
+    </branding>
+    <releases>
+        <release version="1.0.0" date="2026-12-05">
+            <description>
+                <p>First Multfila Studio release, based on OrcaSlicer 2.5.3.</p>
+            </description>
+        </release>
+    </releases>
+</component>

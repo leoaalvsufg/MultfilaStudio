@@ -393,11 +393,11 @@ void wxDataViewTreeCtrlComboPopup::OnDataViewTreeCtrlSelection(wxCommandEvent& e
 	cmb->SetText(selected);
 }
 
-// edit tooltip : change Slic3r to SLIC3R_APP_KEY
+// edit tooltip : change Slic3r to SLIC3R_APP_NAME (the user-visible product name)
 // Temporary workaround for localization
 void edit_tooltip(wxString& tooltip)
 {
-    tooltip.Replace("Slic3r", SLIC3R_APP_KEY, true);
+    tooltip.Replace("Slic3r", SLIC3R_APP_NAME, true);
 }
 
 /* Function for rescale of buttons in Dialog under MSW if dpi is changed.

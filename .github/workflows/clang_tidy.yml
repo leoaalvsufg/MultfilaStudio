@@ -9,13 +9,10 @@ name: clang-tidy
 # paths filter leaves a required check pending forever. A PR with no C++
 # changes finishes after the first step.
 #
-# approve_pr_checks.yml approves this workflow's runs for first-time
-# contributors and finds it by its file name.
 on:
   pull_request:
     branches:
-      - main
-      - release/*
+      - multfila-studio
 
 permissions:
   contents: read
@@ -27,7 +24,7 @@ env:
   REPO: ${{ github.repository }}
   WORKFLOW: build_all.yml
   BASE_REF: ${{ github.base_ref }}
-  JOB: build_linux (${{ vars.SELF_HOSTED && 'orca-lnx-server' || 'ubuntu-24.04' }})
+  JOB: build_linux (ubuntu-24.04)
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
@@ -38,10 +35,9 @@ jobs:
     # Branch protection requires this check by name. Renaming the job disables
     # that gate.
     name: clang-tidy
-    runs-on: ${{ vars.SELF_HOSTED && 'orca-lnx-server' || 'ubuntu-24.04' }}
-    # approve_pr_checks.yml starts first-time contributors' runs without a
-    # maintainer looking at the pull request first. The deps-cache wait alone may
-    # take 100 minutes; this bounds a runaway run without cutting a real one.
+    runs-on: ubuntu-24.04
+    # The deps-cache wait alone may take 100 minutes; this bounds a runaway run
+    # without cutting a real one.
     timeout-minutes: 180
     steps:
       - name: Checkout

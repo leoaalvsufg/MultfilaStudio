@@ -1,0 +1,33 @@
+{
+	"type": "filament",
+	"name": "Multfila ABS @base",
+	"inherits": "fdm_filament_abs",
+	"from": "system",
+	"filament_id": "OFpHZdHH",
+	"instantiation": "false",
+	"filament_vendor": [
+		"Multfila"
+	],
+	"filament_cost": [
+		"99.90"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"0.95",
+		"0.95",
+		"0.95",
+		"0.95",
+		"0.95",
+		"0.95"
+	],
+	"filament_type": [
+		"ABS"
+	]
+}

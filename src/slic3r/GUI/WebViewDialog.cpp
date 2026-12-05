@@ -89,6 +89,13 @@ static json home_page_strings()
         {"clear_all", _u8L("Clear all")},
         {"remove", _u8L("Remove")},
         {"show_in_folder", _u8L("Show in folder")},
+        // Multfila Studio home page blocks (resources/web/include/multfila.js).
+        // TRN Credit line of the setup wizard and home page. Keep both <a>...</a> pairs: the first links to OrcaSlicer, the second to the source code.
+        {"multfila_credit", _u8L("Multfila Studio is based on <a>OrcaSlicer</a> by SoftFever and contributors, licensed under AGPL-3.0. <a>Source code</a>")},
+        {"multfila_cta_title", _u8L("Multfila Filaments")},
+        {"multfila_cta_desc", _u8L("Profiles for Multfila filaments come ready to use in Multfila Studio.")},
+        {"multfila_cta_shop", _u8L("Shop online")},
+        {"multfila_cta_distributors", _u8L("Find a distributor")},
     };
 }
 

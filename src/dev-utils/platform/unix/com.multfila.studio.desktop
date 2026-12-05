@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Multfila Studio
+GenericName=3D Printing Software
+GenericName[pt_BR]=Fatiador para impressão 3D
+Comment=Multfila slicer, based on OrcaSlicer by SoftFever and contributors (AGPL-3.0)
+Comment[pt_BR]=Fatiador da Multfila, baseado no OrcaSlicer (SoftFever e colaboradores), licença AGPL-3.0
+Icon=MultfilaStudio
+Exec=orca-slicer %U
+Terminal=false
+Type=Application
+MimeType=model/stl;model/3mf;application/vnd.ms-3mfdocument;application/prs.wavefront-obj;application/x-amf;x-scheme-handler/multfilastudio;x-scheme-handler/orcaslicer;model/step;
+Categories=Graphics;3DGraphics;Engineering;
+Keywords=3D;Printing;Slicer;slice;3D;printer;convert;gcode;stl;obj;amf;Multfila;filament;
+StartupNotify=false
+StartupWMClass=orca-slicer

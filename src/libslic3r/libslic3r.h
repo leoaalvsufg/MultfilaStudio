@@ -8,10 +8,11 @@
 #include <initializer_list>
 #include <limits>
 #include <utility>
-#define SLIC3R_APP_FULL_NAME "Orca Slicer"
-#define GCODEVIEWER_APP_NAME "OrcaSlicer G-code Viewer"
-#define GCODEVIEWER_APP_KEY  "OrcaSlicerGcodeViewer"
-#define GCODEVIEWER_BUILD_ID std::string("OrcaSlicer G-code Viewer-") + std::string(SLIC3R_VERSION) + std::string("-RC")
+// Multfila Studio is based on OrcaSlicer (SoftFever and contributors), AGPL-3.0.
+#define SLIC3R_APP_FULL_NAME "Multfila Studio"
+#define GCODEVIEWER_APP_NAME "Multfila Studio G-code Viewer"
+#define GCODEVIEWER_APP_KEY  "MultfilaStudioGcodeViewer"
+#define GCODEVIEWER_BUILD_ID std::string("Multfila Studio G-code Viewer-") + std::string(SLIC3R_VERSION) + std::string("-RC")
 
 // this needs to be included early for MSVC (listing it in Build.PL is not enough)
 #include <memory>

@@ -74,6 +74,8 @@ jobs:
           if-no-files-found: warn
       - name: Delete Test Artifact
         if: success()
+        continue-on-error: true
         uses: geekyeggo/delete-artifact@v6
         with:
           name: ${{ inputs.artifact }}
+          failOnError: false

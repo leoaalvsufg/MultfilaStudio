@@ -209,7 +209,9 @@ Http::priv::priv(const std::string &url)
     set_timeout_max(DEFAULT_TIMEOUT_MAX);
 	::curl_easy_setopt(curl, CURLOPT_DEBUGFUNCTION, log_trace);
 	::curl_easy_setopt(curl, CURLOPT_URL, url.c_str());   // curl makes a copy internally
-	::curl_easy_setopt(curl, CURLOPT_USERAGENT, SLIC3R_APP_NAME "/" SoftFever_VERSION);
+	// Multfila Studio: product tokens without spaces; the OrcaSlicer base version stays visible to services
+	// (printer hosts, cloud APIs) that identify the slicer engine by its user agent.
+	::curl_easy_setopt(curl, CURLOPT_USERAGENT, SLIC3R_APP_KEY "/" MULTFILA_VERSION " OrcaSlicer/" SoftFever_VERSION);
 	::curl_easy_setopt(curl, CURLOPT_ERRORBUFFER, &error_buffer.front());
 #ifdef __WINDOWS__
 	::curl_easy_setopt(curl, CURLOPT_SSLVERSION, CURL_SSLVERSION_MAX_TLSv1_2);

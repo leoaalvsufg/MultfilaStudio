@@ -120,12 +120,12 @@ if(ORCA_TOOLS)
         add_executable(OrcaSlicer_profile_validator MACOSX_BUNDLE dev-utils/OrcaSlicer_profile_validator.cpp)
         set_target_properties(OrcaSlicer_profile_validator PROPERTIES
             MACOSX_BUNDLE TRUE
-            MACOSX_BUNDLE_BUNDLE_NAME "OrcaSlicer Profile Validator"
-            MACOSX_BUNDLE_BUNDLE_VERSION "${SLIC3R_VERSION}"
-            MACOSX_BUNDLE_SHORT_VERSION_STRING "${SLIC3R_VERSION}"
-            MACOSX_BUNDLE_IDENTIFIER "com.orcaslicer.OrcaSlicer.profile-validator"
-            MACOSX_BUNDLE_COPYRIGHT "© 2026 OrcaSlicer Pte Ltd All Rights Reserved"
-            MACOSX_BUNDLE_GUI_IDENTIFIER "com.orcaslicer.OrcaSlicer.profile-validator"
+            MACOSX_BUNDLE_BUNDLE_NAME "${SLIC3R_APP_NAME} Profile Validator"
+            MACOSX_BUNDLE_BUNDLE_VERSION "${MULTFILA_VERSION}"
+            MACOSX_BUNDLE_SHORT_VERSION_STRING "${MULTFILA_VERSION}"
+            MACOSX_BUNDLE_IDENTIFIER "${MULTFILA_APP_ID}.profile-validator"
+            MACOSX_BUNDLE_COPYRIGHT "Copyright (C) 2026 OrcaSlicer Pte Ltd. Modifications (C) 2026 Multfila. Licensed under AGPL-3.0"
+            MACOSX_BUNDLE_GUI_IDENTIFIER "${MULTFILA_APP_ID}.profile-validator"
         )
     else()
         add_executable(OrcaSlicer_profile_validator dev-utils/OrcaSlicer_profile_validator.cpp)
@@ -344,10 +344,25 @@ else ()
             set(BIN_RESOURCES_DIR "${CMAKE_CURRENT_BINARY_DIR}/OrcaSlicer.app/Contents/Resources")
             set(BIN_DIR "${CMAKE_CURRENT_BINARY_DIR}/OrcaSlicer.app/Contents/MacOS")
         endif()
+        # Multfila Studio branding of the bundle. The executable inside keeps
+        # the upstream target name (Contents/MacOS/OrcaSlicer) so the build and
+        # packaging scripts stay unchanged; only user-visible metadata changes.
         set(MACOSX_BUNDLE_ICON_FILE Icon.icns)
-        set(MACOSX_BUNDLE_BUNDLE_NAME "OrcaSlicer")
-        set(MACOSX_BUNDLE_SHORT_VERSION_STRING ${SoftFever_VERSION})
-        set(MACOSX_BUNDLE_COPYRIGHT "Copyright(C) 2022-2024 Li Jiang All Rights Reserved")
+        set(MACOSX_BUNDLE_BUNDLE_NAME "${SLIC3R_APP_NAME}")
+        set(MACOSX_BUNDLE_SHORT_VERSION_STRING ${MULTFILA_VERSION})
+        set(MACOSX_BUNDLE_BUNDLE_VERSION ${MULTFILA_VERSION})
+        set(MACOSX_BUNDLE_LONG_VERSION_STRING "${MULTFILA_VERSION} (OrcaSlicer ${SoftFever_VERSION})")
+        set(MACOSX_BUNDLE_INFO_STRING "${SLIC3R_APP_NAME} ${MULTFILA_VERSION}")
+        set(MACOSX_BUNDLE_GUI_IDENTIFIER "${MULTFILA_APP_ID}")
+        set(MACOSX_BUNDLE_COPYRIGHT "Copyright (C) 2026 OrcaSlicer Pte Ltd. Modifications (C) 2026 Multfila. Licensed under AGPL-3.0")
+        set_target_properties(OrcaSlicer PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME "${MACOSX_BUNDLE_BUNDLE_NAME}"
+            MACOSX_BUNDLE_SHORT_VERSION_STRING "${MACOSX_BUNDLE_SHORT_VERSION_STRING}"
+            MACOSX_BUNDLE_BUNDLE_VERSION "${MACOSX_BUNDLE_BUNDLE_VERSION}"
+            MACOSX_BUNDLE_LONG_VERSION_STRING "${MACOSX_BUNDLE_LONG_VERSION_STRING}"
+            MACOSX_BUNDLE_INFO_STRING "${MACOSX_BUNDLE_INFO_STRING}"
+            MACOSX_BUNDLE_GUI_IDENTIFIER "${MACOSX_BUNDLE_GUI_IDENTIFIER}"
+            MACOSX_BUNDLE_COPYRIGHT "${MACOSX_BUNDLE_COPYRIGHT}")
         if (XCODE)
             # Xcode's CodeSign phase fails on the bundled Python runtime's dotted
             # dirs (python3.12) under Contents/MacOS. Skip it for local dev builds

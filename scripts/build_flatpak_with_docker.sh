@@ -77,14 +77,15 @@ esac
 # ---------- version & commit ----------
 cd "$PROJECT_ROOT"
 
-VER_PURE=$(grep 'set(SoftFever_VERSION' version.inc | cut -d '"' -f2)
+VER_PURE=$(grep 'set(MULTFILA_VERSION' version.inc | cut -d '"' -f2)
 if [ -z "$VER_PURE" ]; then
     echo "Error: could not extract version from version.inc" >&2
     exit 1
 fi
 VER="V${VER_PURE}"
-GIT_COMMIT_HASH=$(git rev-parse HEAD)
-BUNDLE_NAME="OrcaSlicer-Linux-flatpak_${VER}_${ARCH}.flatpak"
+# Tolerates a tree without git metadata (source archive, shallow export).
+GIT_COMMIT_HASH=$(git rev-parse HEAD 2>/dev/null || true)
+BUNDLE_NAME="MultfilaStudio-Linux-flatpak_${VER}_${ARCH}.flatpak"
 
 echo "=== OrcaSlicer Flatpak Build ==="
 echo "  Version:    ${VER} (${VER_PURE})"
@@ -98,8 +99,8 @@ echo "  ccache:     enabled"
 echo ""
 
 # ---------- prepare manifest ----------
-MANIFEST_SRC="scripts/flatpak/com.orcaslicer.OrcaSlicer.yml"
-MANIFEST_DOCKER="scripts/flatpak/com.orcaslicer.OrcaSlicer.docker.yml"
+MANIFEST_SRC="scripts/flatpak/com.multfila.studio.yml"
+MANIFEST_DOCKER="scripts/flatpak/com.multfila.studio.docker.yml"
 # Ensure cleanup on exit (success or failure)
 trap 'rm -f "$PROJECT_ROOT/$MANIFEST_DOCKER"' EXIT
 
@@ -204,7 +205,7 @@ flatpak-builder $FORCE_CLEAN_FLAG \
     --arch="$BUILD_ARCH" \
     --repo=flatpak-repo \
     flatpak-build \
-    scripts/flatpak/com.orcaslicer.OrcaSlicer.docker.yml
+    scripts/flatpak/com.multfila.studio.docker.yml
 builder_end=$(date +%s)
 builder_duration=$((builder_end - builder_start))
 
@@ -213,7 +214,7 @@ flatpak build-bundle \
     --arch="$BUILD_ARCH" \
     flatpak-repo \
     "$BUNDLE_NAME" \
-    com.orcaslicer.OrcaSlicer
+    com.multfila.studio
 bundle_end=$(date +%s)
 bundle_duration=$((bundle_end - bundle_start))
 

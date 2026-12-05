@@ -1,0 +1,9 @@
+{
+	"type": "filament",
+	"name": "Multfila PLA Woody @System",
+	"inherits": "Multfila PLA Woody @base",
+	"from": "system",
+	"setting_id": "G79s4h4w3Cq1dRET",
+	"instantiation": "true",
+	"compatible_printers": []
+}

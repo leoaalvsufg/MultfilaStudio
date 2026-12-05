@@ -1,7 +1,14 @@
 var m_ProfileItem;
 
 var FilamentPriority = new Array( "pla","abs","pet","tpu","pc");
-var VendorPriority   = new Array("generic");
+// Multfila Studio: the Multfila vendor is listed first, then the generic profiles.
+var MultfilaVendor   = "multfila";
+var VendorPriority   = new Array(MultfilaVendor, "generic");
+
+function IsMultfilaVendor( sVendor )
+{
+	return String(sVendor).trim().toLowerCase() === MultfilaVendor;
+}
 
 function RequestProfile()
 {
@@ -49,19 +56,22 @@ function SortUI()
 	//	$('#MachineList').hide();
 	//}
 	
-	//Filament - Create sorted array with generic vendor first
+	//Filament - Create sorted array with Multfila first, then generic vendor
 	let FilamentArray=new Array();
 	let GenericFilamentArray=new Array();
+	let MultfilaFilamentArray=new Array();
 	for( let key in m_ProfileItem['filament'] )
 	{
 		let OneFila=m_ProfileItem['filament'][key];
-		if(OneFila['vendor'].toLowerCase() === 'generic')
+		if(IsMultfilaVendor(OneFila['vendor']))
+			MultfilaFilamentArray.push({key: key, data: OneFila});
+		else if(OneFila['vendor'].toLowerCase() === 'generic')
 			GenericFilamentArray.push({key: key, data: OneFila});
 		else
 			FilamentArray.push({key: key, data: OneFila});
 	}
-	// Combine arrays with generic filaments first
-	let SortedFilamentArray = GenericFilamentArray.concat(FilamentArray);
+	// Combine arrays with Multfila filaments first, then generic ones
+	let SortedFilamentArray = MultfilaFilamentArray.concat(GenericFilamentArray, FilamentArray);
 	
 	let HtmlFilament='';
 	let SelectNumber=0;
@@ -142,7 +152,7 @@ function SortUI()
 	        if(pFila.length==0)
 		    {
 				/* ORCA use label tag to allow checkbox to toggle when user ckicked to text */
-			    let HtmlFila='<label class="MItem"><input type="checkbox" onChange="UpdateStats()" vendor="'+fVendor+'"  filatype="'+fType+'" filalist="'+fWholeName+';'+'"  model="'+fModel+'" name="'+fShortName+'" /><span>'+fShortName+'</span></label>';
+			    let HtmlFila='<label class="MItem'+(IsMultfilaVendor(fVendor)?' MultfilaItem':'')+'"><input type="checkbox" onChange="UpdateStats()" vendor="'+fVendor+'"  filatype="'+fType+'" filalist="'+fWholeName+';'+'"  model="'+fModel+'" name="'+fShortName+'" /><span>'+fShortName+'</span></label>';
 			
 			    $("#ItemBlockArea").append(HtmlFila);
 		    } 

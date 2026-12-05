@@ -6,13 +6,14 @@ PRODUCTVERSION @SLIC3R_VERSION@
  {
   BLOCK "040904E4"
   {
-   VALUE "CompanyName", "SoftFever"
+   VALUE "CompanyName", "Multfila"
    VALUE "FileDescription", "@SLIC3R_APP_NAME@"
-   VALUE "FileVersion", "@SLIC3R_BUILD_ID@"
+   VALUE "FileVersion", "@MULTFILA_VERSION@"
    VALUE "ProductName", "@SLIC3R_APP_NAME@"
-   VALUE "ProductVersion", "@SLIC3R_BUILD_ID@"
-   VALUE "InternalName", "@SLIC3R_APP_NAME@"
-   VALUE "LegalCopyright", ""
+   VALUE "ProductVersion", "@MULTFILA_VERSION@"
+   VALUE "InternalName", "@SLIC3R_APP_KEY@"
+   VALUE "LegalCopyright", "Copyright (C) 2026 OrcaSlicer Pte Ltd. Modifications (C) 2026 Multfila. Licensed under AGPL-3.0"
+   VALUE "Comments", "@SLIC3R_APP_NAME@ @MULTFILA_VERSION@ (OrcaSlicer @SoftFever_VERSION@)"
    VALUE "OriginalFilename", "orca-slicer.exe"
   }
  }

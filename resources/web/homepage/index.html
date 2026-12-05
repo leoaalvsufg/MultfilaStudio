@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Cache-Control" content="max-age=7200" />
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport" />	
-<title>homepage</title>
+<title>Multfila Studio</title>
 <link rel="stylesheet" type="text/css" href="../include/global.css" />	<!-- ORCA One for all-->
 <link rel="stylesheet" type="text/css" href="./css/home.css" />
 <!-- <link rel="stylesheet" type="text/css" href="./css/dark.css" />	 -->
@@ -15,7 +15,9 @@
 
 <link rel="stylesheet" type="text/css" href="../include/swiper/swiper-bundle.min.css" />
 <script type="text/javascript" src="../include/swiper/swiper-bundle.min.js"></script>
-<script type="text/javascript" src="../include/i18n.js"></script>		
+<script type="text/javascript" src="../include/i18n.js"></script>
+<link rel="stylesheet" type="text/css" href="../include/multfila.css" />
+<script type="text/javascript" src="../include/multfila.js"></script>		
 	
 <script type="text/javascript" src="js/home.js"></script>
 </head>
@@ -125,7 +127,20 @@
 				<div class="TextS1" data-i18n="open_project">Open Project</div>
 				<div class="MenuDesc">3mf</div>
 			</div>
-		</div>		
+		</div>
+		<!-- Multfila filaments call-to-action. The banner image is optional: when img/multfila-hero.jpg
+		     is missing the card falls back to the brand gradient. -->
+		<div id="MultfilaPromo">
+			<img id="MultfilaPromoImg" src="img/multfila-hero.jpg" alt="" onerror="this.style.display='none'" />
+			<div id="MultfilaPromoBody">
+				<div id="MultfilaPromoTitle" data-multfila-i18n="multfila_cta_title">Filamentos Multfila</div>
+				<div id="MultfilaPromoDesc" data-multfila-i18n="multfila_cta_desc">Os perfis dos filamentos Multfila já vêm prontos para usar no Multfila Studio.</div>
+				<div id="MultfilaPromoBtns">
+					<a class="MultfilaBtn MultfilaBtnPrimary" href="https://shop.multfila.com.br/" data-multfila-url="shop" data-multfila-i18n="multfila_cta_shop">Comprar na loja</a>
+					<a class="MultfilaBtn MultfilaBtnGhost" href="https://www.multfila.com.br/distribuidores" data-multfila-url="distributors" data-multfila-i18n="multfila_cta_distributors">Encontrar distribuidor</a>
+				</div>
+			</div>
+		</div>
 	</div>
 	
 	<div id="DebugText"></div>	
@@ -159,6 +174,9 @@
 			-->	
 		</div>
 	</div>
+
+	<!-- Required credit: Multfila Studio is based on OrcaSlicer (AGPL-3.0). Keep it visible. -->
+	<div id="MultfilaHomeFooter" class="MultfilaCredit">Multfila Studio é baseado no OrcaSlicer (SoftFever e colaboradores), licença AGPL-3.0.</div>
 	
     <div style="height: 14px;"></div>	
 	<!--

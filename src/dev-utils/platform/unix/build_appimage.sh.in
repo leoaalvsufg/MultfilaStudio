@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 APPIMAGETOOLURL="https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-$(uname -m).AppImage"
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-REPO_ROOT="$(cd -- "${SCRIPT_DIR}/../../.." && pwd)"
+# Configured by CMake, so the source tree is known exactly.
+REPO_ROOT="@CMAKE_SOURCE_DIR@"
 
 
-APP_IMAGE="@SLIC3R_APP_KEY@_Linux_V@SoftFever_VERSION@.AppImage"
+APP_IMAGE="@SLIC3R_APP_KEY@_Linux_V@MULTFILA_VERSION@.AppImage"
 
 wget ${APPIMAGETOOLURL} -O ../appimagetool.AppImage
 chmod +x ../appimagetool.AppImage
@@ -16,36 +16,45 @@ fi
 mv @SLIC3R_APP_CMD@ AppRun
 chmod +x AppRun
 
-cp resources/images/@SLIC3R_APP_KEY@_192px.png @SLIC3R_APP_KEY@.png
+# Multfila artwork. Falls back to the upstream file name (the branding assets
+# overwrite it in place), so a missing MultfilaStudio_192px.png does not break the image.
+ICON_SRC="resources/images/@SLIC3R_APP_KEY@_192px.png"
+[ -f "${ICON_SRC}" ] || ICON_SRC="resources/images/OrcaSlicer_192px.png"
+cp "${ICON_SRC}" @SLIC3R_APP_KEY@.png
 mkdir -p usr/share/icons/hicolor/192x192/apps
-cp resources/images/@SLIC3R_APP_KEY@_192px.png usr/share/icons/hicolor/192x192/apps/@SLIC3R_APP_KEY@.png
-cat <<EOF > com.orcaslicer.@SLIC3R_APP_KEY@.desktop
+cp "${ICON_SRC}" usr/share/icons/hicolor/192x192/apps/@SLIC3R_APP_KEY@.png
+cat <<EOF > @MULTFILA_APP_ID@.desktop
 [Desktop Entry]
-Name=@SLIC3R_APP_KEY@
+Name=@SLIC3R_APP_NAME@
+Comment=Based on OrcaSlicer by SoftFever and contributors, AGPL-3.0
 Exec=AppRun %F
 Icon=@SLIC3R_APP_KEY@
 Type=Application
-Categories=Utility;
+Categories=Graphics;3DGraphics;Engineering;
 MimeType=model/stl;application/vnd.ms-3mfdocument;application/prs.wavefront-obj;application/x-amf;
+StartupWMClass=orca-slicer
 EOF
 
 mkdir -p usr/share/applications
-cp com.orcaslicer.@SLIC3R_APP_KEY@.desktop usr/share/applications/
+cp @MULTFILA_APP_ID@.desktop usr/share/applications/
 
 mkdir -p usr/share/metainfo
-cp "${REPO_ROOT}/scripts/flatpak/com.orcaslicer.@SLIC3R_APP_KEY@.metainfo.xml" \
-  "usr/share/metainfo/com.orcaslicer.@SLIC3R_APP_KEY@.metainfo.xml"
-cp "${REPO_ROOT}/scripts/flatpak/com.orcaslicer.@SLIC3R_APP_KEY@.metainfo.xml" \
-  "usr/share/metainfo/com.orcaslicer.@SLIC3R_APP_KEY@.appdata.xml"
+cp "${REPO_ROOT}/scripts/flatpak/@MULTFILA_APP_ID@.metainfo.xml" \
+  "usr/share/metainfo/@MULTFILA_APP_ID@.metainfo.xml"
+cp "${REPO_ROOT}/scripts/flatpak/@MULTFILA_APP_ID@.metainfo.xml" \
+  "usr/share/metainfo/@MULTFILA_APP_ID@.appdata.xml"
 
 
 export ARCH=$(uname -m)
 
+# The output name is given explicitly: appimagetool would otherwise derive it
+# from the desktop entry's Name, which contains a space. --no-appstream keeps
+# the build independent of whether the host has an AppStream validator; the
+# metainfo is still embedded.
 if [ -f /.dockerenv ] ; then # Only run if inside of a Docker Container
-  ../appimagetool.AppImage --appimage-extract-and-run . $([ -n "${container}" ] && echo '--appimage-extract-and-run')
+  ../appimagetool.AppImage --appimage-extract-and-run --no-appstream . "${APP_IMAGE}" $([ -n "${container}" ] && echo '--appimage-extract-and-run')
 else
-  ../appimagetool.AppImage . $([ -n "${container}" ] && echo '--appimage-extract-and-run')
+  ../appimagetool.AppImage $([ -n "${container}" ] && echo '--appimage-extract-and-run') --no-appstream . "${APP_IMAGE}"
 fi
 
-mv @SLIC3R_APP_KEY@-$(uname -m).AppImage ${APP_IMAGE}
-chmod +x ${APP_IMAGE}
+chmod +x "${APP_IMAGE}"

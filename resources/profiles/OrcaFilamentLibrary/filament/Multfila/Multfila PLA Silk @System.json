@@ -1,0 +1,17 @@
+{
+	"type": "filament",
+	"name": "Multfila PLA Silk @System",
+	"inherits": "Multfila PLA Silk @base",
+	"from": "system",
+	"setting_id": "g1ZjJlvS7eVyTpqT",
+	"instantiation": "true",
+	"filament_max_volumetric_speed": [
+		"7.5",
+		"7.5",
+		"7.5",
+		"7.5",
+		"7.5",
+		"7.5"
+	],
+	"compatible_printers": []
+}
