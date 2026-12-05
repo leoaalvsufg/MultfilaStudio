@@ -28,6 +28,9 @@ credit lists are preserved unchanged.*
    Multfila (#3B9C32 e tons derivados); no modo escuro, o destaque é #3FAB35.
 3. **Perfis de filamento Multfila / Bundled Multfila filament profiles** — inclusão de um conjunto de perfis de
    filamento Multfila (valores iniciais derivados dos perfis de referência equivalentes da biblioteca do OrcaSlicer).
+   A marca de impressoras "Multfila" (`resources/profiles/Multfila`) traz a impressora "Multfila 01", cujas
+   configurações de máquina e de processo são uma cópia dos perfis da Sovol SV08 MAX do OrcaSlicer (mesa de
+   500 x 500 x 500 mm, Klipper), com os filamentos Multfila como padrão.
 4. **Assistente de configuração / Setup wizard defaults** — os perfis Multfila aparecem e vêm selecionados por padrão.
 5. **Verificação de atualizações / Update-check URL** — a verificação de novas versões aponta para as versões do
    Multfila Studio em <https://github.com/leoaalvsufg/MultfilaStudio> em vez das versões do OrcaSlicer.

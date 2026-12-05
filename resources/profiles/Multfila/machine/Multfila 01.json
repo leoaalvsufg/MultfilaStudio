@@ -1,0 +1,12 @@
+{
+    "type": "machine_model",
+    "name": "Multfila 01",
+    "model_id": "Multfila-01",
+    "nozzle_diameter": "0.2;0.4;0.6;0.8;1.0",
+    "machine_tech": "FFF",
+    "family": "Multfila",
+    "bed_model": "multfila_01_buildplate_model.stl",
+    "bed_texture": "multfila_01_buildplate_texture.svg",
+    "hotend_model": "",
+    "default_materials": "Multfila PLA @System;Multfila PETG @System;Multfila ABS @System;Multfila PLA Silk @System;Multfila PLA Matte @System;Multfila PLA Galaxy @System;Multfila PLA Woody @System;Multfila TPU 95A @System"
+}

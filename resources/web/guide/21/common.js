@@ -76,9 +76,10 @@ function HandleModelList( pVal )
 
 	// ORCA ensure list correctly ordered
 	pModel = pModel.sort((a, b)=>(a["vendor"].localeCompare(b["vendor"])))
-	pModel = [ // move custom printers to top
+	pModel = [ // Multfila printers first, then custom printers, then the other brands
+		...pModel.filter(i=>i.vendor === "Multfila"),
 		...pModel.filter(i=>i.vendor === "Custom"),
-		...pModel.filter(i=>i.vendor !== "Custom")
+		...pModel.filter(i=>i.vendor !== "Custom" && i.vendor !== "Multfila")
 	];
 	
 	let nTotal=pModel.length;
