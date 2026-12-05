@@ -1,3 +1,4 @@
+#include <boost/algorithm/string/case_conv.hpp>
 #include <boost/filesystem/path.hpp>
 #include <boost/filesystem/operations.hpp>
 #include <boost/nowide/filesystem.hpp>
@@ -113,8 +114,9 @@ TEST_CASE("Plugin audit denies host-managed filenames anywhere", "[audit]")
 
     SECTION("matching is case-insensitive on every platform")
     {
-        CHECK(mgr.is_denied_filename(fs::path("orcaslicer.conf")));
-        CHECK(mgr.is_denied_filename(fs::path("ORCASLICER.CONF")));
+        // The app's own config file name, spelled in lower and in upper case.
+        CHECK(mgr.is_denied_filename(fs::path(boost::to_lower_copy(std::string(SLIC3R_APP_KEY ".conf")))));
+        CHECK(mgr.is_denied_filename(fs::path(boost::to_upper_copy(std::string(SLIC3R_APP_KEY ".conf")))));
         CHECK(mgr.is_denied_filename(fs::path("ORCA_REFRESH_TOKEN.SEC")));
     }
 
