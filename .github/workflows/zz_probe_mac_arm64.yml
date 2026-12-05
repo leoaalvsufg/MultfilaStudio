@@ -1,0 +1,34 @@
+name: probe-mac-arm64
+
+# Multfila Studio is based on OrcaSlicer (SoftFever and contributors), AGPL-3.0.
+# Builds unsigned macOS (universal DMG), Windows x64 (installer + portable zip)
+# and Linux x86_64 (AppImage) packages and uploads them as workflow artifacts.
+# A pushed v* tag also attaches them to a draft GitHub release of this repository.
+# A push that changes only docs or Markdown files does not start a build.
+
+on:
+  push:
+    branches: [ci-probe]
+
+# What the build legs need: read the sources, and delete their intermediate
+# artifacts and stale compiler caches. Jobs that need more ask for it themselves.
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+
+  build_macos_arch:
+    strategy:
+      fail-fast: false
+      matrix:
+        arch:
+          - arm64
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/build_check_cache.yml
+    with:
+      os: macos-15
+      arch: ${{ matrix.arch }}
+      build-deps-only: ${{ inputs.build-deps-only || false }}
+    secrets: inherit
+
