@@ -203,6 +203,11 @@ body
 	color: var(--main-color-fixed);
 }
 
+.AccountSoon  /*----"coming soon", under the provider name so the name is not cut short----*/
+{
+	line-height: 14px;
+}
+
 .AccountChevron
 {
 	display: none;
