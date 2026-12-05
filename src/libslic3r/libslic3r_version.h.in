@@ -7,6 +7,9 @@
 #define SoftFever_VERSION "@SoftFever_VERSION@"
 #define MULTFILA_VERSION "@MULTFILA_VERSION@"
 #define MULTFILA_APP_ID "@MULTFILA_APP_ID@"
+// Multfila Cloud is not operated yet. While this is 0 the app never signs in to, or opens, the
+// OrcaSlicer cloud service the upstream code targets; it tells the user the cloud is not available.
+#define MULTFILA_CLOUD_ENABLED 0
 #define SLIC3R_BUILD_ID "@SLIC3R_BUILD_ID@"
 //#define SLIC3R_RC_VERSION "@SLIC3R_VERSION@"
 #define BBL_INTERNAL_TESTING @BBL_INTERNAL_TESTING@

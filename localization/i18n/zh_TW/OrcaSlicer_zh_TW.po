@@ -2547,18 +2547,18 @@ msgstr "預設「%s」的雲端同步衝突："
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"此預設在 OrcaCloud 中有較新的版本。\n"
+"此預設在 Multfila Cloud 中有較新的版本。\n"
 "拉取會下載雲端副本。強制推送會以您的本機預設覆寫它。"
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"OrcaCloud 中已存在同名的預設。\n"
+"Multfila Cloud 中已存在同名的預設。\n"
 "拉取會下載雲端副本。強制推送會以您的本機預設覆寫它。"
 
 # AI Translated
@@ -2712,8 +2712,8 @@ msgid "These presets could not be migrated:"
 msgstr "無法遷移這些預設："
 
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "您的 Orca Cloud 設定檔（使用者 ID：\"%s\"）"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "您的 Multfila Cloud 設定檔（使用者 ID：\"%s\"）"
 
 msgid "your default profile"
 msgstr "您的預設設定檔"
@@ -2726,11 +2726,11 @@ msgstr "使用者設定檔（資料夾：\"%s\"）"
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "在 %s 中找到現有的使用者預設。\n"
-"您要將它們遷移到您的 OrcaCloud 設定檔嗎？\n"
+"您要將它們遷移到您的 Multfila Cloud 設定檔嗎？\n"
 "這會複製您的預設，讓您在新帳號下也能使用。"
 
 msgid "Migrate User Presets"
@@ -8119,8 +8119,8 @@ msgstr "設定檔組"
 msgid "Sync Presets"
 msgstr "同步預設"
 
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "從 OrcaCloud 拉取並套用最新的預設"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "從 Multfila Cloud 拉取並套用最新的預設"
 
 msgid "You must be logged in to sync presets from cloud."
 msgstr "您必須登入才能從雲端同步預設。"
@@ -8279,13 +8279,13 @@ msgid "The project is no longer available."
 msgstr "此專案已無法使用。"
 
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"您是否要從 Orca Cloud 同步您的個人資料？\n"
+"您是否要從 Multfila Cloud 同步您的個人資料？\n"
 "其中包含以下資訊：\n"
 "1. 列印參數預設\n"
 "2. 線材預設\n"
@@ -8312,8 +8312,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "請確認列印裝置是否已連線。"
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "登入 OrcaCloud 以檢視攝影機畫面。"
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "登入 Multfila Cloud 以檢視攝影機畫面。"
 
 msgid "Initializing..."
 msgstr "正在初始化..."
@@ -11063,8 +11063,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "同步 AMS 線材資訊"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "目前預設所需的 OrcaCloud 外掛尚未安裝："
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "目前預設所需的 Multfila Cloud 外掛尚未安裝："
 
 # AI Translated
 msgid "Install Plugins"
@@ -11075,8 +11075,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "目前預設所需的本機外掛遺失："
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "在 OrcaCloud 上尋找"
+msgid "Find on Multfila Cloud"
+msgstr "在 Multfila Cloud 上尋找"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -11231,8 +11231,8 @@ msgstr "北美"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "其他"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "修改區域會自動登出您的帳號。\n"
@@ -12047,13 +12047,13 @@ msgid "Stealth mode"
 msgstr "無痕模式"
 
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"這會停用所有雲端功能，包括 Orca Cloud 設定檔同步。偏好完全離線工作的使用者可以啟用此選項。\n"
+"這會停用所有雲端功能，包括 Multfila Cloud 設定檔同步。偏好完全離線工作的使用者可以啟用此選項。\n"
 "\n"
-"注意：啟用無痕模式時，您的使用者設定檔將不會備份到 Orca Cloud。"
+"注意：啟用無痕模式時，您的使用者設定檔將不會備份到 Multfila Cloud。"
 
 msgid "Hide login side panel"
 msgstr "隱藏登入側邊面板"
@@ -12073,8 +12073,8 @@ msgstr "雲端供應商"
 msgid "Enable Bambu Cloud"
 msgstr "啟用 Bambu Cloud"
 
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "允許在登入 Orca Cloud 的同時登入 Bambu Cloud。啟用後，首頁會顯示 Bambu 登入區塊。"
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "允許在登入 Multfila Cloud 的同時登入 Bambu Cloud。啟用後，首頁會顯示 Bambu 登入區塊。"
 
 msgid "Update & sync"
 msgstr "更新與同步"
@@ -15280,11 +15280,11 @@ msgstr "至少要選擇一款線材。"
 msgid "Do you want to use the default filament?"
 msgstr "您要使用預設線材嗎？"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "這會停用所有雲端功能，包括 Orca Cloud 設定檔同步。偏好完全離線工作的使用者可以啟用此選項。"
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "這會停用所有雲端功能，包括 Multfila Cloud 設定檔同步。偏好完全離線工作的使用者可以啟用此選項。"
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "注意：啟用無痕模式時，您的使用者設定檔將不會備份到 Orca Cloud。"
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "注意：啟用無痕模式時，您的使用者設定檔將不會備份到 Multfila Cloud。"
 
 # AI Translated
 msgid "Enable Stealth Mode."
@@ -28097,8 +28097,8 @@ msgid "ExportPresetBundle"
 msgstr "匯出設定檔組"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "匯出至 OrcaCloud"
+msgid "Export to Multfila Cloud"
+msgstr "匯出至 Multfila Cloud"
 
 # AI Translated
 msgid "Export to folder"
@@ -36020,8 +36020,8 @@ msgid "Explore more texture libraries"
 msgstr "探索更多紋理庫"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "在首頁中開啟 OrcaCloud，瀏覽外掛。"
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "在首頁中開啟 Multfila Cloud，瀏覽外掛。"
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -37859,8 +37859,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "啟用此外掛以設定其功能"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "<a>點此</a>在 OrcaCloud 上檢視"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "<a>點此</a>在 Multfila Cloud 上檢視"
 
 # AI Translated
 msgid "Activated"
@@ -37899,8 +37899,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "選擇一個外掛以檢視其狀態與詳細資訊。"
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "孤立：此外掛已不再訂閱，或已無法在 OrcaCloud 中取得。本機副本仍保持安裝，可繼續使用。"
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "孤立：此外掛已不再訂閱，或已無法在 Multfila Cloud 中取得。本機副本仍保持安裝，可繼續使用。"
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -39396,12 +39396,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "無法從雲端擷取外掛，詳情請參閱記錄檔。"
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "請登入 OrcaCloud 以安裝此外掛。"
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "請登入 Multfila Cloud 以安裝此外掛。"
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "OrcaCloud 沒有傳回已訂閱的雲端外掛。"
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "Multfila Cloud 沒有傳回已訂閱的雲端外掛。"
 
 # AI Translated
 msgid "Failed to download cloud plugin."

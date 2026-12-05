@@ -2430,18 +2430,18 @@ msgstr "ความขัดแย้งในการซิงค์คลา
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"พรีเซ็ตนี้มีเวอร์ชันที่ใหม่กว่าใน OrcaCloud\n"
+"พรีเซ็ตนี้มีเวอร์ชันที่ใหม่กว่าใน Multfila Cloud\n"
 "Pull จะดาวน์โหลดสำเนาบนคลาวด์ Force push จะเขียนทับด้วยพรีเซ็ตในเครื่องของคุณ"
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"มีพรีเซ็ตชื่อนี้อยู่แล้วใน OrcaCloud\n"
+"มีพรีเซ็ตชื่อนี้อยู่แล้วใน Multfila Cloud\n"
 "Pull จะดาวน์โหลดสำเนาบนคลาวด์ Force push จะเขียนทับด้วยพรีเซ็ตในเครื่องของคุณ"
 
 # AI Translated
@@ -2594,8 +2594,8 @@ msgid "These presets could not be migrated:"
 msgstr "ไม่สามารถย้ายพรีเซ็ตเหล่านี้ได้:"
 
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "โปรไฟล์ Orca Cloud ของคุณ (รหัสผู้ใช้: \"%s\")"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "โปรไฟล์ Multfila Cloud ของคุณ (รหัสผู้ใช้: \"%s\")"
 
 msgid "your default profile"
 msgstr "โปรไฟล์เริ่มต้นของคุณ"
@@ -2607,11 +2607,11 @@ msgstr "โปรไฟล์ผู้ใช้ (โฟลเดอร์: \"%s\
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "พบค่าที่ตั้งล่วงหน้าของผู้ใช้ที่มีอยู่ใน %s\n"
-"คุณต้องการย้ายไปยังโปรไฟล์ OrcaCloud ของคุณหรือไม่?\n"
+"คุณต้องการย้ายไปยังโปรไฟล์ Multfila Cloud ของคุณหรือไม่?\n"
 "การดำเนินการนี้จะคัดลอกค่าที่ตั้งล่วงหน้าของคุณเพื่อให้สามารถใช้งานได้ภายใต้บัญชีใหม่ของคุณ"
 
 # AI Translated
@@ -7751,8 +7751,8 @@ msgstr "ชุดที่ตั้งไว้ล่วงหน้า"
 msgid "Sync Presets"
 msgstr "ซิงค์พรีเซ็ต"
 
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "ดึงและใช้ค่าที่ตั้งล่วงหน้าล่าสุดจาก OrcaCloud"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "ดึงและใช้ค่าที่ตั้งล่วงหน้าล่าสุดจาก Multfila Cloud"
 
 msgid "You must be logged in to sync presets from cloud."
 msgstr "คุณต้องเข้าสู่ระบบเพื่อซิงค์ค่าที่ตั้งล่วงหน้าจากคลาวด์"
@@ -7901,13 +7901,13 @@ msgid "The project is no longer available."
 msgstr "โครงการนี้ไม่สามารถใช้ได้อีกต่อไป"
 
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"คุณต้องการซิงโครไนซ์ข้อมูลส่วนบุคคลของคุณจาก Orca Cloud หรือไม่?\n"
+"คุณต้องการซิงโครไนซ์ข้อมูลส่วนบุคคลของคุณจาก Multfila Cloud หรือไม่?\n"
 "ประกอบด้วยข้อมูลต่อไปนี้:\n"
 "1. กระบวนการที่ตั้งไว้ล่วงหน้า\n"
 "2. ค่าที่ตั้งไว้ล่วงหน้าของ เส้นพลาสติก\n"
@@ -7932,8 +7932,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "โปรดยืนยันว่าเครื่องพิมพ์เชื่อมต่ออยู่หรือไม่"
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "เข้าสู่ระบบ OrcaCloud เพื่อดูกล้อง"
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "เข้าสู่ระบบ Multfila Cloud เพื่อดูกล้อง"
 
 msgid "Initializing..."
 msgstr "กำลังเริ่มต้น..."
@@ -10576,8 +10576,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "ประสานข้อมูล AMS เส้นพลาสติก"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "ยังไม่ได้ติดตั้งปลั๊กอิน OrcaCloud ที่พรีเซ็ตปัจจุบันต้องการ:"
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "ยังไม่ได้ติดตั้งปลั๊กอิน Multfila Cloud ที่พรีเซ็ตปัจจุบันต้องการ:"
 
 # AI Translated
 msgid "Install Plugins"
@@ -10588,8 +10588,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "ปลั๊กอินในเครื่องที่พรีเซ็ตปัจจุบันต้องการหายไป:"
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "ค้นหาบน OrcaCloud"
+msgid "Find on Multfila Cloud"
+msgstr "ค้นหาบน Multfila Cloud"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -10735,8 +10735,8 @@ msgstr "อเมริกาเหนือ"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "อื่นๆ"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "การเปลี่ยนภูมิภาคจะออกจากระบบบัญชีของคุณ\n"
@@ -11518,13 +11518,13 @@ msgid "Stealth mode"
 msgstr "โหมดซ่อนตัว"
 
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"ตัวเลือกนี้จะปิดการใช้งานฟีเจอร์คลาวด์ทั้งหมด รวมถึงการซิงก์โปรไฟล์ Orca Cloud ผู้ใช้ที่ต้องการทำงานแบบออฟไลน์ทั้งหมดสามารถเปิดตัวเลือกนี้ได้\n"
+"ตัวเลือกนี้จะปิดการใช้งานฟีเจอร์คลาวด์ทั้งหมด รวมถึงการซิงก์โปรไฟล์ Multfila Cloud ผู้ใช้ที่ต้องการทำงานแบบออฟไลน์ทั้งหมดสามารถเปิดตัวเลือกนี้ได้\n"
 "\n"
-"หมายเหตุ: เมื่อเปิดโหมดซ่อนตัว โปรไฟล์ผู้ใช้ของคุณจะไม่ถูกสำรองไปยัง Orca Cloud"
+"หมายเหตุ: เมื่อเปิดโหมดซ่อนตัว โปรไฟล์ผู้ใช้ของคุณจะไม่ถูกสำรองไปยัง Multfila Cloud"
 
 msgid "Hide login side panel"
 msgstr "ซ่อนแผงเข้าสู่ระบบด้านข้าง"
@@ -11544,8 +11544,8 @@ msgstr "ผู้ให้บริการคลาวด์"
 msgid "Enable Bambu Cloud"
 msgstr "เปิดใช้งาน Bambu Cloud"
 
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "อนุญาตให้เข้าสู่ระบบ Bambu Cloud ควบคู่ไปกับ Orca Cloud เมื่อเปิดใช้งาน ส่วนเข้าสู่ระบบ Bambu จะปรากฏบนหน้าแรก"
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "อนุญาตให้เข้าสู่ระบบ Bambu Cloud ควบคู่ไปกับ Multfila Cloud เมื่อเปิดใช้งาน ส่วนเข้าสู่ระบบ Bambu จะปรากฏบนหน้าแรก"
 
 msgid "Update & sync"
 msgstr "อัปเดตและซิงค์"
@@ -14631,11 +14631,11 @@ msgstr "ต้องเลือกเส้นพลาสติกอย่า
 msgid "Do you want to use the default filament?"
 msgstr "คุณต้องการใช้เส้นพลาสติกเริ่มต้นหรือไม่?"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "ตัวเลือกนี้จะปิดการใช้งานฟีเจอร์คลาวด์ทั้งหมด รวมถึงการซิงก์โปรไฟล์ Orca Cloud ผู้ใช้ที่ต้องการทำงานแบบออฟไลน์ทั้งหมดสามารถเปิดตัวเลือกนี้ได้"
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "ตัวเลือกนี้จะปิดการใช้งานฟีเจอร์คลาวด์ทั้งหมด รวมถึงการซิงก์โปรไฟล์ Multfila Cloud ผู้ใช้ที่ต้องการทำงานแบบออฟไลน์ทั้งหมดสามารถเปิดตัวเลือกนี้ได้"
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "หมายเหตุ: เมื่อเปิดโหมดซ่อนตัว โปรไฟล์ผู้ใช้ของคุณจะไม่ถูกสำรองไปยัง Orca Cloud"
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "หมายเหตุ: เมื่อเปิดโหมดซ่อนตัว โปรไฟล์ผู้ใช้ของคุณจะไม่ถูกสำรองไปยัง Multfila Cloud"
 
 # AI Translated
 msgid "Enable Stealth Mode."
@@ -26739,8 +26739,8 @@ msgid "ExportPresetBundle"
 msgstr "ส่งออกชุดค่าที่ตั้งไว้ล่วงหน้า"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "ส่งออกไปยัง OrcaCloud"
+msgid "Export to Multfila Cloud"
+msgstr "ส่งออกไปยัง Multfila Cloud"
 
 # AI Translated
 msgid "Export to folder"
@@ -34622,8 +34622,8 @@ msgid "Explore more texture libraries"
 msgstr "สำรวจคลังพื้นผิวเพิ่มเติม"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "เปิด OrcaCloud ในหน้าแรกเพื่อเรียกดูปลั๊กอิน"
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "เปิด Multfila Cloud ในหน้าแรกเพื่อเรียกดูปลั๊กอิน"
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -36462,8 +36462,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "เปิดใช้งานปลั๊กอินนี้เพื่อกำหนดค่าความสามารถ"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "ดูบน OrcaCloud <a>ที่นี่</a>"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "ดูบน Multfila Cloud <a>ที่นี่</a>"
 
 # AI Translated
 msgid "Activated"
@@ -36502,8 +36502,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "เลือกปลั๊กอินเพื่อดูสถานะและรายละเอียด"
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "ตกค้าง: ปลั๊กอินนี้ไม่ได้ติดตามแล้วหรือไม่มีใน OrcaCloud อีกต่อไป สำเนาในเครื่องยังคงติดตั้งอยู่และยังใช้งานได้"
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "ตกค้าง: ปลั๊กอินนี้ไม่ได้ติดตามแล้วหรือไม่มีใน Multfila Cloud อีกต่อไป สำเนาในเครื่องยังคงติดตั้งอยู่และยังใช้งานได้"
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -38005,12 +38005,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "ดึงปลั๊กอินจากคลาวด์ไม่สำเร็จ ดูรายละเอียดในล็อก"
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "เข้าสู่ระบบ OrcaCloud เพื่อติดตั้งปลั๊กอินนี้"
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "เข้าสู่ระบบ Multfila Cloud เพื่อติดตั้งปลั๊กอินนี้"
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "OrcaCloud ไม่ส่งปลั๊กอินบนคลาวด์ที่ติดตามไว้กลับมา"
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "Multfila Cloud ไม่ส่งปลั๊กอินบนคลาวด์ที่ติดตามไว้กลับมา"
 
 # AI Translated
 msgid "Failed to download cloud plugin."

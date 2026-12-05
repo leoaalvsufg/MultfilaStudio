@@ -184,9 +184,14 @@ function SetCloudMode( bOn )
 	}
 }
 
+/*---- Multfila Cloud is not operated yet: the app answers the command with a notice, so the
+      page keeps its current board instead of switching to the cloud pane. ----*/
+var m_MultfilaCloudEnabled=false;
+
 function GotoCloud()
 {
-	SetCloudMode(true);
+	if( m_MultfilaCloudEnabled )
+		SetCloudMode(true);
 	SendSimpleCommand("homepage_open_cloud");
 }
 

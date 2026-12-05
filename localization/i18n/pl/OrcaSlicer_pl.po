@@ -2475,18 +2475,18 @@ msgstr "Konflikt synchronizacji z chmurą dla profilu „%s”:"
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Ten profil ma nowszą wersję w OrcaCloud.\n"
+"Ten profil ma nowszą wersję w Multfila Cloud.\n"
 "Pobranie ściąga kopię z chmury. Wymuszone wysłanie nadpisuje ją Twoim profilem lokalnym."
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Profil o tej nazwie już istnieje w OrcaCloud.\n"
+"Profil o tej nazwie już istnieje w Multfila Cloud.\n"
 "Pobranie ściąga kopię z chmury. Wymuszone wysłanie nadpisuje ją Twoim profilem lokalnym."
 
 # AI Translated
@@ -2648,8 +2648,8 @@ msgstr "Nie udało się przenieść tych profili:"
 
 # AI Translated
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "Twój profil Orca Cloud (ID użytkownika: „%s”)"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "Twój profil Multfila Cloud (ID użytkownika: „%s”)"
 
 # AI Translated
 msgid "your default profile"
@@ -2664,11 +2664,11 @@ msgstr "profil użytkownika (folder: „%s”)"
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "W %s znaleziono istniejące profile użytkownika.\n"
-"Czy chcesz przenieść je do swojego profilu OrcaCloud?\n"
+"Czy chcesz przenieść je do swojego profilu Multfila Cloud?\n"
 "Spowoduje to skopiowanie profili, aby były dostępne na Twoim nowym koncie."
 
 # AI Translated
@@ -7912,8 +7912,8 @@ msgid "Sync Presets"
 msgstr "Synchronizuj profile"
 
 # AI Translated
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "Pobierz i zastosuj najnowsze profile z OrcaCloud"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "Pobierz i zastosuj najnowsze profile z Multfila Cloud"
 
 # AI Translated
 msgid "You must be logged in to sync presets from cloud."
@@ -8074,13 +8074,13 @@ msgstr "Projekt jest już niedostępny."
 
 # AI Translated
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"Czy chcesz zsynchronizować swoje dane osobiste z Orca Cloud?\n"
+"Czy chcesz zsynchronizować swoje dane osobiste z Multfila Cloud?\n"
 "Zawierają one następujące informacje:\n"
 "1. Profile procesu\n"
 "2. Profile filamentu\n"
@@ -8106,8 +8106,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "Proszę potwierdzić, czy drukarka jest podłączona."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "Zaloguj się do OrcaCloud, aby wyświetlić obraz z kamery."
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "Zaloguj się do Multfila Cloud, aby wyświetlić obraz z kamery."
 
 msgid "Initializing..."
 msgstr "Inicjowanie..."
@@ -10809,8 +10809,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "Synchronizuj informacje o filamentach w AMS"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "Wtyczki OrcaCloud wymagane przez bieżący profil nie są zainstalowane:"
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "Wtyczki Multfila Cloud wymagane przez bieżący profil nie są zainstalowane:"
 
 # AI Translated
 msgid "Install Plugins"
@@ -10821,8 +10821,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "Brakuje lokalnych wtyczek wymaganych przez bieżący profil:"
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "Znajdź w OrcaCloud"
+msgid "Find on Multfila Cloud"
+msgstr "Znajdź w Multfila Cloud"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -10968,8 +10968,8 @@ msgstr "Ameryka Północna"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "Inne"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "Zmiana regionu spowoduje wylogowanie z aktualnego konta.\n"
@@ -11814,13 +11814,13 @@ msgstr "Tryb niewidoczny"
 
 # AI Translated
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"Wyłącza wszystkie funkcje chmurowe, w tym synchronizację profili Orca Cloud. Użytkownicy, którzy wolą pracować całkowicie offline, mogą włączyć tę opcję.\n"
+"Wyłącza wszystkie funkcje chmurowe, w tym synchronizację profili Multfila Cloud. Użytkownicy, którzy wolą pracować całkowicie offline, mogą włączyć tę opcję.\n"
 "\n"
-"Uwaga: gdy tryb Stealth jest włączony, Twoje profile użytkownika nie będą kopiowane do Orca Cloud."
+"Uwaga: gdy tryb Stealth jest włączony, Twoje profile użytkownika nie będą kopiowane do Multfila Cloud."
 
 # AI Translated
 msgid "Hide login side panel"
@@ -11846,8 +11846,8 @@ msgid "Enable Bambu Cloud"
 msgstr "Włącz Bambu Cloud"
 
 # AI Translated
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "Zezwól na logowanie do Bambu Cloud obok Orca Cloud. Po włączeniu na stronie głównej pojawi się sekcja logowania Bambu."
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "Zezwól na logowanie do Bambu Cloud obok Multfila Cloud. Po włączeniu na stronie głównej pojawi się sekcja logowania Bambu."
 
 # AI Translated
 msgid "Update & sync"
@@ -14998,11 +14998,11 @@ msgstr "Przynajmniej jeden filament musi być wybrany."
 msgid "Do you want to use the default filament?"
 msgstr "Czy chcesz użyć domyślnego filamentu?"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "Wyłącza wszystkie funkcje chmurowe, w tym synchronizację profili Orca Cloud. Użytkownicy, którzy wolą pracować całkowicie offline, mogą włączyć tę opcję."
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "Wyłącza wszystkie funkcje chmurowe, w tym synchronizację profili Multfila Cloud. Użytkownicy, którzy wolą pracować całkowicie offline, mogą włączyć tę opcję."
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "Uwaga: gdy tryb Stealth jest włączony, Twoje profile użytkownika nie będą kopiowane do Orca Cloud."
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "Uwaga: gdy tryb Stealth jest włączony, Twoje profile użytkownika nie będą kopiowane do Multfila Cloud."
 
 msgid "Enable Stealth Mode."
 msgstr "Włącz tryb «Niewidzialny»"
@@ -27309,8 +27309,8 @@ msgid "ExportPresetBundle"
 msgstr "ExportPresetBundle"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "Eksportuj do OrcaCloud"
+msgid "Export to Multfila Cloud"
+msgstr "Eksportuj do Multfila Cloud"
 
 # AI Translated
 msgid "Export to folder"
@@ -35199,8 +35199,8 @@ msgid "Explore more texture libraries"
 msgstr "Przeglądaj więcej bibliotek tekstur"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "Otwiera OrcaCloud na stronie głównej, aby przeglądać wtyczki."
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "Otwiera Multfila Cloud na stronie głównej, aby przeglądać wtyczki."
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -37054,8 +37054,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "Aktywuj tę wtyczkę, aby skonfigurować jej możliwości"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "Zobacz w OrcaCloud <a>tutaj</a>"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "Zobacz w Multfila Cloud <a>tutaj</a>"
 
 # AI Translated
 msgid "Activated"
@@ -37094,8 +37094,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "Wybierz wtyczkę, aby wyświetlić jej stan i szczegóły."
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "Osierocone: ta wtyczka nie jest już subskrybowana ani dostępna w OrcaCloud. Lokalna kopia pozostaje zainstalowana i nadal można jej używać."
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "Osierocone: ta wtyczka nie jest już subskrybowana ani dostępna w Multfila Cloud. Lokalna kopia pozostaje zainstalowana i nadal można jej używać."
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -38641,12 +38641,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "Nie udało się pobrać wtyczek z chmury. Szczegóły znajdziesz w logach."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "Zaloguj się do OrcaCloud, aby zainstalować tę wtyczkę."
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "Zaloguj się do Multfila Cloud, aby zainstalować tę wtyczkę."
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "OrcaCloud nie zwrócił subskrybowanej wtyczki z chmury."
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "Multfila Cloud nie zwrócił subskrybowanej wtyczki z chmury."
 
 # AI Translated
 msgid "Failed to download cloud plugin."

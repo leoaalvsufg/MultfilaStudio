@@ -5142,10 +5142,25 @@ void GUI_App::ShowDownNetPluginDlg() {
     }
 }
 
+bool GUI_App::notify_cloud_unavailable()
+{
+    if (MULTFILA_CLOUD_ENABLED)
+        return false;
+    // Deferred: callers include webview script-message callbacks and notification handlers.
+    CallAfter([]() {
+        MessageDialog dlg(nullptr, _L("Multfila Cloud is not available yet."), wxString::FromUTF8(SLIC3R_APP_NAME), wxOK | wxICON_INFORMATION);
+        dlg.ShowModal();
+    });
+    return true;
+}
+
 void GUI_App::ShowUserLogin(bool show, const std::string& provider)
 {
     // Show user Login Dialog for specified cloud
     if (show) {
+        // Bambu Cloud keeps its own login; every other provider is the cloud Multfila does not operate yet.
+        if (provider != BBL_CLOUD_PROVIDER && notify_cloud_unavailable())
+            return;
         try {
             delete login_dlg;
             auto cloud_agent = m_agent->get_cloud_agent(provider);
@@ -5802,6 +5817,8 @@ std::string GUI_App::handle_web_request(std::string cmd)
 
 void GUI_App::open_orca_cloud(const std::string& next)
 {
+    if (notify_cloud_unavailable())
+        return;
     // Remembered so a login while the pane is open re-seeds the same page rather than the default.
     m_cloud_open_path = next;
     // Deferred: set_cloud_mode() may create the second native webview, so this must not run inside
@@ -6011,11 +6028,11 @@ void GUI_App::on_http_error(wxCommandEvent &evt)
 
             switch (conflict_code) {
             case -1:
-                text = header + " " + _u8L("This preset has a newer version in OrcaCloud.\n"
+                text = header + " " + _u8L("This preset has a newer version in Multfila Cloud.\n"
                             "Pull downloads the cloud copy. Force push overwrites it with your local preset.");
                 break;
             case -2:
-                text = header + " " + _u8L("A preset with this name already exists in OrcaCloud.\n"
+                text = header + " " + _u8L("A preset with this name already exists in Multfila Cloud.\n"
                             "Pull downloads the cloud copy. Force push overwrites it with your local preset.");
                 break;
             case -3:
@@ -7420,7 +7437,7 @@ bool GUI_App::maybe_migrate_user_presets_on_login()
     wxString source_description;
     if (source_is_bbl) {
         source_description = wxString::Format(
-            _L("your Orca Cloud profile (user ID: \"%s\")"),
+            _L("your Multfila Cloud profile (user ID: \"%s\")"),
             from_u8(source_dir.filename().string()));
     } else if (source_is_default) {
         source_description = _L("your default profile");
@@ -7432,7 +7449,7 @@ bool GUI_App::maybe_migrate_user_presets_on_login()
 
     wxString msg = wxString::Format(
         _L("Existing user presets were found in %s.\n"
-           "Do you want to migrate them to your OrcaCloud profile?\n"
+           "Do you want to migrate them to your Multfila Cloud profile?\n"
            "This will copy your presets so they are available under your new account."),
         source_description);
 

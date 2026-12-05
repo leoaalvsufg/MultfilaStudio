@@ -34,6 +34,9 @@ credit lists are preserved unchanged.*
    A sincronização remota de perfis (OTA) com os servidores do OrcaSlicer foi desativada; os perfis passam a ser
    atualizados junto com as versões do Multfila Studio. O filamento padrão de uma impressora recém-adicionada é o
    "Multfila PLA" quando compatível.
+   Os recursos de nuvem são exibidos como "Multfila Cloud" e estão desligados (`MULTFILA_CLOUD_ENABLED 0`): o
+   aplicativo não faz login nem abre o serviço de nuvem do OrcaSlicer, e informa que a nuvem ainda não está disponível.
+   Na lista de regiões, a opção "Outras" é exibida como "Brasil" (o valor interno não mudou).
 6. **Créditos e licença / Credits and license** — janela "Sobre" e janela "Informações de licença" passam a exibir o
    Multfila Studio, mantendo todos os créditos do OrcaSlicer e das bibliotecas de terceiros, com o aviso de
    modificação e o link para o código-fonte.

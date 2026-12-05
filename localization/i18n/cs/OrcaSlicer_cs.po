@@ -2463,18 +2463,18 @@ msgstr "Konflikt cloudové synchronizace u předvolby „%s“:"
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Tato předvolba má v OrcaCloud novější verzi.\n"
+"Tato předvolba má v Multfila Cloud novější verzi.\n"
 "Stáhnout načte kopii z cloudu. Vynutit odeslání ji přepíše vaší místní předvolbou."
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Předvolba s tímto názvem již v OrcaCloud existuje.\n"
+"Předvolba s tímto názvem již v Multfila Cloud existuje.\n"
 "Stáhnout načte kopii z cloudu. Vynutit odeslání ji přepíše vaší místní předvolbou."
 
 # AI Translated
@@ -2630,8 +2630,8 @@ msgid "These presets could not be migrated:"
 msgstr "Tyto předvolby se nepodařilo převést:"
 
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "váš profil Orca Cloud (ID uživatele: \"%s\")"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "váš profil Multfila Cloud (ID uživatele: \"%s\")"
 
 msgid "your default profile"
 msgstr "váš výchozí profil"
@@ -2643,11 +2643,11 @@ msgstr "uživatelský profil (složka: \"%s\")"
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "Byly nalezeny existující uživatelské předvolby v %s.\n"
-"Chcete je převést do svého profilu OrcaCloud?\n"
+"Chcete je převést do svého profilu Multfila Cloud?\n"
 "Tím se vaše předvolby zkopírují a budou dostupné pod novým účtem."
 
 msgid "Migrate User Presets"
@@ -7866,8 +7866,8 @@ msgid "Sync Presets"
 msgstr "Synchronizovat předvolby"
 
 # AI Translated
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "Stáhnout a použít nejnovější předvolby z OrcaCloud"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "Stáhnout a použít nejnovější předvolby z Multfila Cloud"
 
 # AI Translated
 msgid "You must be logged in to sync presets from cloud."
@@ -8022,13 +8022,13 @@ msgid "The project is no longer available."
 msgstr "Projekt již není dostupný."
 
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"Chcete synchronizovat svá osobní data z Orca Cloud?\n"
+"Chcete synchronizovat svá osobní data z Multfila Cloud?\n"
 "Obsahují následující informace:\n"
 "1. Předvolby procesu\n"
 "2. Předvolby filamentů\n"
@@ -8053,8 +8053,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "Ověřte, že je tiskárna připojena."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "Pro zobrazení kamery se přihlaste k OrcaCloud."
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "Pro zobrazení kamery se přihlaste k Multfila Cloud."
 
 msgid "Initializing..."
 msgstr "Inicializace..."
@@ -10726,8 +10726,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "Synchronizovat informace o filamentech AMS"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "Pluginy OrcaCloud vyžadované aktuální předvolbou nejsou nainstalovány:"
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "Pluginy Multfila Cloud vyžadované aktuální předvolbou nejsou nainstalovány:"
 
 # AI Translated
 msgid "Install Plugins"
@@ -10738,8 +10738,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "Chybí místní pluginy vyžadované aktuální předvolbou:"
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "Najít v OrcaCloud"
+msgid "Find on Multfila Cloud"
+msgstr "Najít v Multfila Cloud"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -10884,8 +10884,8 @@ msgstr "Severní Amerika"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "Ostatní"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "Změna oblasti vás odhlásí z účtu.\n"
@@ -11691,20 +11691,20 @@ msgstr "Stealth režim"
 
 # AI Translated
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"Tím se vypnou všechny cloudové funkce včetně synchronizace profilů s Orca Cloud. Uživatelé, kteří chtějí pracovat zcela offline, mohou tuto možnost zapnout.\n"
+"Tím se vypnou všechny cloudové funkce včetně synchronizace profilů s Multfila Cloud. Uživatelé, kteří chtějí pracovat zcela offline, mohou tuto možnost zapnout.\n"
 "\n"
-"Poznámka: Je-li Stealth režim zapnut, nebudou vaše uživatelské profily zálohovány do Orca Cloud."
+"Poznámka: Je-li Stealth režim zapnut, nebudou vaše uživatelské profily zálohovány do Multfila Cloud."
 
 # AI Translated
 msgid "Hide login side panel"
 msgstr "Skrýt boční panel přihlášení"
 
 msgid "Hide the login side panel on the home page."
-msgstr "Tímto zakážete všechny cloudové služby, například Orca Cloud a Bambu Cloud. Zároveň se zastaví i přenos dat do cloudových služeb Bambu. Uživatelé, kteří nepoužívají tiskárny BBL nebo používají pouze režim LAN, mohou tuto funkci bez obav zapnout."
+msgstr "Tímto zakážete všechny cloudové služby, například Multfila Cloud a Bambu Cloud. Zároveň se zastaví i přenos dat do cloudových služeb Bambu. Uživatelé, kteří nepoužívají tiskárny BBL nebo používají pouze režim LAN, mohou tuto funkci bez obav zapnout."
 
 msgid "Network test"
 msgstr "Test sítě"
@@ -11719,8 +11719,8 @@ msgstr "Poskytovatelé cloudu"
 msgid "Enable Bambu Cloud"
 msgstr "Povolit Bambu Cloud"
 
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "Povolit přihlášení do Bambu Cloud vedle Orca Cloud. Po zapnutí se na domovské stránce zobrazí sekce pro přihlášení k Bambu."
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "Povolit přihlášení do Bambu Cloud vedle Multfila Cloud. Po zapnutí se na domovské stránce zobrazí sekce pro přihlášení k Bambu."
 
 msgid "Update & sync"
 msgstr "Aktualizace a synchronizace"
@@ -14872,11 +14872,11 @@ msgstr "Musí být vybraný alespoň jeden Filament."
 msgid "Do you want to use the default filament?"
 msgstr "Chcete použít výchozí Filament?"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "Tím se vypnou všechny cloudové funkce včetně synchronizace profilů s Orca Cloud. Uživatelé, kteří chtějí pracovat zcela offline, mohou tuto možnost zapnout."
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "Tím se vypnou všechny cloudové funkce včetně synchronizace profilů s Multfila Cloud. Uživatelé, kteří chtějí pracovat zcela offline, mohou tuto možnost zapnout."
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "Poznámka: Je-li Stealth režim zapnut, nebudou vaše uživatelské profily zálohovány do Orca Cloud."
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "Poznámka: Je-li Stealth režim zapnut, nebudou vaše uživatelské profily zálohovány do Multfila Cloud."
 
 # AI Translated
 msgid "Enable Stealth Mode."
@@ -27053,8 +27053,8 @@ msgid "ExportPresetBundle"
 msgstr "ExportPresetBundle"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "Exportovat do OrcaCloud"
+msgid "Export to Multfila Cloud"
+msgstr "Exportovat do Multfila Cloud"
 
 # AI Translated
 msgid "Export to folder"
@@ -35024,8 +35024,8 @@ msgid "Explore more texture libraries"
 msgstr "Prozkoumat další knihovny textur"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "Otevře OrcaCloud na domovské stránce a umožní procházet pluginy."
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "Otevře Multfila Cloud na domovské stránce a umožní procházet pluginy."
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -36887,8 +36887,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "Pro konfiguraci schopností tento plugin aktivujte"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "Zobrazit v OrcaCloud <a>zde</a>"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "Zobrazit v Multfila Cloud <a>zde</a>"
 
 # AI Translated
 msgid "Activated"
@@ -36927,8 +36927,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "Vyberte plugin pro zobrazení jeho stavu a podrobností."
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "Osiřelý: Tento plugin již není odebírán ani dostupný v OrcaCloud. Místní kopie zůstává nainstalovaná a lze ji dál používat."
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "Osiřelý: Tento plugin již není odebírán ani dostupný v Multfila Cloud. Místní kopie zůstává nainstalovaná a lze ji dál používat."
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -38483,12 +38483,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "Nepodařilo se načíst pluginy z cloudu. Podrobnosti najdete v logu."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "Pro instalaci tohoto pluginu se přihlaste k OrcaCloud."
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "Pro instalaci tohoto pluginu se přihlaste k Multfila Cloud."
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "Odebíraný cloudový plugin nebyl OrcaCloud vrácen."
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "Odebíraný cloudový plugin nebyl Multfila Cloud vrácen."
 
 # AI Translated
 msgid "Failed to download cloud plugin."

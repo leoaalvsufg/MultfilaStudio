@@ -2522,18 +2522,18 @@ msgstr "Xung đột đồng bộ cloud cho cài đặt sẵn \"%s\":"
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Cài đặt sẵn này có phiên bản mới hơn trên OrcaCloud.\n"
+"Cài đặt sẵn này có phiên bản mới hơn trên Multfila Cloud.\n"
 "Kéo về sẽ tải bản trên cloud. Đẩy ép buộc sẽ ghi đè bản đó bằng cài đặt sẵn cục bộ của bạn."
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"Đã có một cài đặt sẵn trùng tên trên OrcaCloud.\n"
+"Đã có một cài đặt sẵn trùng tên trên Multfila Cloud.\n"
 "Kéo về sẽ tải bản trên cloud. Đẩy ép buộc sẽ ghi đè bản đó bằng cài đặt sẵn cục bộ của bạn."
 
 # AI Translated
@@ -2697,8 +2697,8 @@ msgstr "Không thể di chuyển các cài đặt sẵn này:"
 
 # AI Translated
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "hồ sơ Orca Cloud của bạn (ID người dùng: \"%s\")"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "hồ sơ Multfila Cloud của bạn (ID người dùng: \"%s\")"
 
 # AI Translated
 msgid "your default profile"
@@ -2713,11 +2713,11 @@ msgstr "một hồ sơ người dùng (thư mục: \"%s\")"
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "Đã tìm thấy cài đặt sẵn người dùng trong %s.\n"
-"Bạn có muốn di chuyển chúng sang hồ sơ OrcaCloud của mình không?\n"
+"Bạn có muốn di chuyển chúng sang hồ sơ Multfila Cloud của mình không?\n"
 "Thao tác này sẽ sao chép các cài đặt sẵn của bạn để chúng khả dụng dưới tài khoản mới."
 
 # AI Translated
@@ -8113,8 +8113,8 @@ msgid "Sync Presets"
 msgstr "Đồng bộ cài đặt sẵn"
 
 # AI Translated
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "Kéo về và áp dụng các cài đặt sẵn mới nhất từ OrcaCloud"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "Kéo về và áp dụng các cài đặt sẵn mới nhất từ Multfila Cloud"
 
 # AI Translated
 msgid "You must be logged in to sync presets from cloud."
@@ -8268,13 +8268,13 @@ msgstr "Dự án không còn khả dụng."
 
 # AI Translated
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"Bạn có muốn đồng bộ dữ liệu cá nhân từ Orca Cloud không?\n"
+"Bạn có muốn đồng bộ dữ liệu cá nhân từ Multfila Cloud không?\n"
 "Dữ liệu bao gồm các thông tin sau:\n"
 "1. Cài đặt sẵn Process\n"
 "2. Cài đặt sẵn Filament\n"
@@ -8300,8 +8300,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "Vui lòng xác nhận xem máy in đã kết nối chưa."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "Đăng nhập OrcaCloud để xem camera."
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "Đăng nhập Multfila Cloud để xem camera."
 
 msgid "Initializing..."
 msgstr "Đang khởi tạo..."
@@ -11066,8 +11066,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "Đồng bộ thông tin filament trong AMS"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "Các plugin OrcaCloud mà cài đặt sẵn hiện tại yêu cầu chưa được cài đặt:"
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "Các plugin Multfila Cloud mà cài đặt sẵn hiện tại yêu cầu chưa được cài đặt:"
 
 # AI Translated
 msgid "Install Plugins"
@@ -11078,8 +11078,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "Thiếu các plugin cục bộ mà cài đặt sẵn hiện tại yêu cầu:"
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "Tìm trên OrcaCloud"
+msgid "Find on Multfila Cloud"
+msgstr "Tìm trên Multfila Cloud"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -11233,8 +11233,8 @@ msgstr "Bắc Mỹ"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "Khác"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "Thay đổi khu vực sẽ đăng xuất tài khoản của bạn.\n"
@@ -12089,13 +12089,13 @@ msgstr "Chế độ ẩn danh"
 
 # AI Translated
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"Tùy chọn này tắt toàn bộ tính năng cloud, bao gồm cả đồng bộ hồ sơ Orca Cloud. Người dùng muốn làm việc hoàn toàn ngoại tuyến có thể bật tùy chọn này.\n"
+"Tùy chọn này tắt toàn bộ tính năng cloud, bao gồm cả đồng bộ hồ sơ Multfila Cloud. Người dùng muốn làm việc hoàn toàn ngoại tuyến có thể bật tùy chọn này.\n"
 "\n"
-"Lưu ý: Khi Chế độ ẩn danh được bật, hồ sơ người dùng của bạn sẽ không được sao lưu lên Orca Cloud."
+"Lưu ý: Khi Chế độ ẩn danh được bật, hồ sơ người dùng của bạn sẽ không được sao lưu lên Multfila Cloud."
 
 # AI Translated
 msgid "Hide login side panel"
@@ -12121,8 +12121,8 @@ msgid "Enable Bambu Cloud"
 msgstr "Bật Bambu Cloud"
 
 # AI Translated
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "Cho phép đăng nhập Bambu Cloud song song với Orca Cloud. Khi bật, một mục đăng nhập Bambu sẽ xuất hiện trên trang chủ."
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "Cho phép đăng nhập Bambu Cloud song song với Multfila Cloud. Khi bật, một mục đăng nhập Bambu sẽ xuất hiện trên trang chủ."
 
 # AI Translated
 msgid "Update & sync"
@@ -15339,11 +15339,11 @@ msgstr "Phải chọn ít nhất một filament."
 msgid "Do you want to use the default filament?"
 msgstr "Bạn có muốn dùng filament mặc định không?"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "Tùy chọn này tắt toàn bộ tính năng cloud, bao gồm cả đồng bộ hồ sơ Orca Cloud. Người dùng muốn làm việc hoàn toàn ngoại tuyến có thể bật tùy chọn này."
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "Tùy chọn này tắt toàn bộ tính năng cloud, bao gồm cả đồng bộ hồ sơ Multfila Cloud. Người dùng muốn làm việc hoàn toàn ngoại tuyến có thể bật tùy chọn này."
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "Lưu ý: Khi Chế độ ẩn danh được bật, hồ sơ người dùng của bạn sẽ không được sao lưu lên Orca Cloud."
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "Lưu ý: Khi Chế độ ẩn danh được bật, hồ sơ người dùng của bạn sẽ không được sao lưu lên Multfila Cloud."
 
 # AI Translated
 msgid "Enable Stealth Mode."
@@ -27698,8 +27698,8 @@ msgid "ExportPresetBundle"
 msgstr "ExportPresetBundle"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "Xuất lên OrcaCloud"
+msgid "Export to Multfila Cloud"
+msgstr "Xuất lên Multfila Cloud"
 
 # AI Translated
 msgid "Export to folder"
@@ -35601,8 +35601,8 @@ msgid "Explore more texture libraries"
 msgstr "Khám phá thêm thư viện kết cấu"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "Mở OrcaCloud trong trang chủ để duyệt plugin."
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "Mở Multfila Cloud trong trang chủ để duyệt plugin."
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -37440,8 +37440,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "Kích hoạt plugin này để cấu hình các khả năng của nó"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "Xem trên OrcaCloud <a>tại đây</a>"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "Xem trên Multfila Cloud <a>tại đây</a>"
 
 # AI Translated
 msgid "Activated"
@@ -37480,8 +37480,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "Chọn một plugin để xem trạng thái và chi tiết của nó."
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "Mồ côi: Plugin này không còn được đăng ký hoặc không còn khả dụng trên OrcaCloud. Bản cục bộ vẫn được cài đặt và vẫn có thể sử dụng."
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "Mồ côi: Plugin này không còn được đăng ký hoặc không còn khả dụng trên Multfila Cloud. Bản cục bộ vẫn được cài đặt và vẫn có thể sử dụng."
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -38980,12 +38980,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "Không lấy được plugin từ đám mây. Xem nhật ký để biết chi tiết."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "Đăng nhập OrcaCloud để cài đặt plugin này."
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "Đăng nhập Multfila Cloud để cài đặt plugin này."
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "OrcaCloud không trả về plugin đám mây đã đăng ký."
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "Multfila Cloud không trả về plugin đám mây đã đăng ký."
 
 # AI Translated
 msgid "Failed to download cloud plugin."

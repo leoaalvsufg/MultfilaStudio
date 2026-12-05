@@ -2444,18 +2444,18 @@ msgstr "사전 설정 \"%s\"의 클라우드 동기화 충돌:"
 
 # AI Translated
 msgid ""
-"This preset has a newer version in OrcaCloud.\n"
+"This preset has a newer version in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"이 사전 설정은 OrcaCloud에 더 최신 버전이 있습니다.\n"
+"이 사전 설정은 Multfila Cloud에 더 최신 버전이 있습니다.\n"
 "가져오기는 클라우드 사본을 다운로드합니다. 강제 푸시는 로컬 사전 설정으로 클라우드 사본을 덮어씁니다."
 
 # AI Translated
 msgid ""
-"A preset with this name already exists in OrcaCloud.\n"
+"A preset with this name already exists in Multfila Cloud.\n"
 "Pull downloads the cloud copy. Force push overwrites it with your local preset."
 msgstr ""
-"같은 이름의 사전 설정이 이미 OrcaCloud에 있습니다.\n"
+"같은 이름의 사전 설정이 이미 Multfila Cloud에 있습니다.\n"
 "가져오기는 클라우드 사본을 다운로드합니다. 강제 푸시는 로컬 사전 설정으로 클라우드 사본을 덮어씁니다."
 
 # AI Translated
@@ -2611,8 +2611,8 @@ msgstr "다음 사전 설정을 이전하지 못했습니다:"
 
 # AI Translated
 #, c-format, boost-format
-msgid "your Orca Cloud profile (user ID: \"%s\")"
-msgstr "Orca Cloud 프로필(사용자 ID: \"%s\")"
+msgid "your Multfila Cloud profile (user ID: \"%s\")"
+msgstr "Multfila Cloud 프로필(사용자 ID: \"%s\")"
 
 # AI Translated
 msgid "your default profile"
@@ -2627,11 +2627,11 @@ msgstr "사용자 프로필(폴더: \"%s\")"
 #, c-format, boost-format
 msgid ""
 "Existing user presets were found in %s.\n"
-"Do you want to migrate them to your OrcaCloud profile?\n"
+"Do you want to migrate them to your Multfila Cloud profile?\n"
 "This will copy your presets so they are available under your new account."
 msgstr ""
 "%s에서 기존 사용자 사전 설정을 찾았습니다.\n"
-"OrcaCloud 프로필로 이전하시겠습니까?\n"
+"Multfila Cloud 프로필로 이전하시겠습니까?\n"
 "사전 설정이 복사되어 새 계정에서도 사용할 수 있게 됩니다."
 
 # AI Translated
@@ -7818,8 +7818,8 @@ msgid "Sync Presets"
 msgstr "사전 설정 동기화"
 
 # AI Translated
-msgid "Pull and apply the latest presets from OrcaCloud"
-msgstr "OrcaCloud에서 최신 사전 설정을 가져와 적용합니다"
+msgid "Pull and apply the latest presets from Multfila Cloud"
+msgstr "Multfila Cloud에서 최신 사전 설정을 가져와 적용합니다"
 
 # AI Translated
 msgid "You must be logged in to sync presets from cloud."
@@ -7972,13 +7972,13 @@ msgstr "프로젝트를 더 이상 사용할 수 없습니다."
 
 # AI Translated
 msgid ""
-"Do you want to synchronize your personal data from Orca Cloud?\n"
+"Do you want to synchronize your personal data from Multfila Cloud?\n"
 "It contains the following information:\n"
 "1. The Process presets\n"
 "2. The Filament presets\n"
 "3. The Printer presets"
 msgstr ""
-"Orca Cloud에서 개인 데이터를 동기화하시겠습니까?\n"
+"Multfila Cloud에서 개인 데이터를 동기화하시겠습니까?\n"
 "다음 정보가 포함됩니다:\n"
 "1. 프로세스 사전 설정\n"
 "2. 필라멘트 사전 설정\n"
@@ -8004,8 +8004,8 @@ msgid "Please confirm if the printer is connected."
 msgstr "프린터가 연결되어 있는지 확인하세요."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to view the camera."
-msgstr "카메라를 보려면 OrcaCloud에 로그인하십시오."
+msgid "Sign in to Multfila Cloud to view the camera."
+msgstr "카메라를 보려면 Multfila Cloud에 로그인하십시오."
 
 msgid "Initializing..."
 msgstr "초기화 중..."
@@ -10695,8 +10695,8 @@ msgid "Synchronize AMS Filament Information"
 msgstr "AMS 필라멘트 정보 동기화"
 
 # AI Translated
-msgid "OrcaCloud plugins required by the current preset are not installed:"
-msgstr "현재 사전 설정에 필요한 OrcaCloud 플러그인이 설치되어 있지 않습니다:"
+msgid "Multfila Cloud plugins required by the current preset are not installed:"
+msgstr "현재 사전 설정에 필요한 Multfila Cloud 플러그인이 설치되어 있지 않습니다:"
 
 # AI Translated
 msgid "Install Plugins"
@@ -10707,8 +10707,8 @@ msgid "Local plugins required by the current preset are missing:"
 msgstr "현재 사전 설정에 필요한 로컬 플러그인이 없습니다:"
 
 # AI Translated
-msgid "Find on OrcaCloud"
-msgstr "OrcaCloud에서 찾기"
+msgid "Find on Multfila Cloud"
+msgstr "Multfila Cloud에서 찾기"
 
 # AI Translated
 msgid "Plugins required by the current preset are not activated:"
@@ -10855,8 +10855,8 @@ msgstr "북아메리카"
 
 # AI Translated
 msgctxt "Region"
-msgid "Others"
-msgstr "기타"
+msgid "Brazil"
+msgstr ""
 
 msgid "Changing the region will log you out of your account.\n"
 msgstr "지역을 변경하면 계정에서 로그아웃됩니다.\n"
@@ -11703,13 +11703,13 @@ msgstr "스텔스 모드"
 
 # AI Translated
 msgid ""
-"This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
+"This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option.\n"
 "\n"
-"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
+"Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
 msgstr ""
-"이 옵션은 Orca Cloud 프로필 동기화를 포함한 모든 클라우드 기능을 비활성화합니다. 완전히 오프라인으로 작업하려는 사용자는 이 옵션을 활성화할 수 있습니다.\n"
+"이 옵션은 Multfila Cloud 프로필 동기화를 포함한 모든 클라우드 기능을 비활성화합니다. 완전히 오프라인으로 작업하려는 사용자는 이 옵션을 활성화할 수 있습니다.\n"
 "\n"
-"참고: 스텔스 모드를 활성화하면 사용자 프로필이 Orca Cloud에 백업되지 않습니다."
+"참고: 스텔스 모드를 활성화하면 사용자 프로필이 Multfila Cloud에 백업되지 않습니다."
 
 # AI Translated
 msgid "Hide login side panel"
@@ -11734,8 +11734,8 @@ msgid "Enable Bambu Cloud"
 msgstr "Bambu Cloud 활성화"
 
 # AI Translated
-msgid "Allow logging into Bambu Cloud alongside Orca Cloud. When enabled, a Bambu login section appears on the homepage."
-msgstr "Orca Cloud와 함께 Bambu Cloud에도 로그인할 수 있도록 허용합니다. 활성화하면 홈 화면에 Bambu 로그인 영역이 표시됩니다."
+msgid "Allow logging into Bambu Cloud alongside Multfila Cloud. When enabled, a Bambu login section appears on the homepage."
+msgstr "Multfila Cloud와 함께 Bambu Cloud에도 로그인할 수 있도록 허용합니다. 활성화하면 홈 화면에 Bambu 로그인 영역이 표시됩니다."
 
 # AI Translated
 msgid "Update & sync"
@@ -14886,11 +14886,11 @@ msgstr "하나 이상의 필라멘트를 선택해야 합니다."
 msgid "Do you want to use the default filament?"
 msgstr "기본 필라멘트를 사용하시겠습니까?"
 
-msgid "This disables all cloud features, including Orca Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
-msgstr "이 옵션은 Orca Cloud 프로필 동기화를 포함한 모든 클라우드 기능을 비활성화합니다. 완전히 오프라인으로 작업하려는 사용자는 이 옵션을 활성화할 수 있습니다."
+msgid "This disables all cloud features, including Multfila Cloud profile syncing. Users who prefer to work entirely offline can enable this option."
+msgstr "이 옵션은 Multfila Cloud 프로필 동기화를 포함한 모든 클라우드 기능을 비활성화합니다. 완전히 오프라인으로 작업하려는 사용자는 이 옵션을 활성화할 수 있습니다."
 
-msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Orca Cloud."
-msgstr "참고: 스텔스 모드를 활성화하면 사용자 프로필이 Orca Cloud에 백업되지 않습니다."
+msgid "Note: When Stealth Mode is enabled, your user profiles will not be backed up to Multfila Cloud."
+msgstr "참고: 스텔스 모드를 활성화하면 사용자 프로필이 Multfila Cloud에 백업되지 않습니다."
 
 # AI Translated
 msgid "Enable Stealth Mode."
@@ -27248,8 +27248,8 @@ msgid "ExportPresetBundle"
 msgstr "ExportPresetBundle"
 
 # AI Translated
-msgid "Export to OrcaCloud"
-msgstr "OrcaCloud로 내보내기"
+msgid "Export to Multfila Cloud"
+msgstr "Multfila Cloud로 내보내기"
 
 # AI Translated
 msgid "Export to folder"
@@ -35150,8 +35150,8 @@ msgid "Explore more texture libraries"
 msgstr "더 많은 텍스처 라이브러리 둘러보기"
 
 # AI Translated
-msgid "Opens OrcaCloud in the Home page to browse for plugins."
-msgstr "홈 페이지에서 OrcaCloud를 열어 플러그인을 찾아봅니다."
+msgid "Opens Multfila Cloud in the Home page to browse for plugins."
+msgstr "홈 페이지에서 Multfila Cloud를 열어 플러그인을 찾아봅니다."
 
 # AI Translated
 msgid "Import your own image as a height map. It is converted to the format the slicer bakes from and saved to your personal texture folder, kept separate from the textures shipped with Multfila Studio."
@@ -36990,8 +36990,8 @@ msgid "Activate this plugin to configure its capabilities"
 msgstr "기능을 구성하려면 이 플러그인을 활성화하세요"
 
 # AI Translated
-msgid "View on OrcaCloud <a>here</a>"
-msgstr "<a>여기</a>를 클릭하여 OrcaCloud에서 보기"
+msgid "View on Multfila Cloud <a>here</a>"
+msgstr "<a>여기</a>를 클릭하여 Multfila Cloud에서 보기"
 
 # AI Translated
 msgid "Activated"
@@ -37030,8 +37030,8 @@ msgid "Select a plugin to view its status and details."
 msgstr "상태와 세부 정보를 보려면 플러그인을 선택하세요."
 
 # AI Translated
-msgid "Orphaned: This plugin is no longer subscribed or available in OrcaCloud. The local copy remains installed and can still be used."
-msgstr "분리됨: 이 플러그인은 더 이상 구독되어 있지 않거나 OrcaCloud에서 사용할 수 없습니다. 로컬 사본은 설치된 상태로 남아 있으며 계속 사용할 수 있습니다."
+msgid "Orphaned: This plugin is no longer subscribed or available in Multfila Cloud. The local copy remains installed and can still be used."
+msgstr "분리됨: 이 플러그인은 더 이상 구독되어 있지 않거나 Multfila Cloud에서 사용할 수 없습니다. 로컬 사본은 설치된 상태로 남아 있으며 계속 사용할 수 있습니다."
 
 # AI Translated
 msgid "A newer plugin version is available."
@@ -38531,12 +38531,12 @@ msgid "Failed to fetch plugins from the cloud. See logs for details."
 msgstr "클라우드에서 플러그인을 가져오지 못했습니다. 자세한 내용은 로그를 확인하세요."
 
 # AI Translated
-msgid "Sign in to OrcaCloud to install this plugin."
-msgstr "이 플러그인을 설치하려면 OrcaCloud에 로그인하세요."
+msgid "Sign in to Multfila Cloud to install this plugin."
+msgstr "이 플러그인을 설치하려면 Multfila Cloud에 로그인하세요."
 
 # AI Translated
-msgid "Subscribed cloud plugin was not returned by OrcaCloud."
-msgstr "구독한 클라우드 플러그인이 OrcaCloud에서 반환되지 않았습니다."
+msgid "Subscribed cloud plugin was not returned by Multfila Cloud."
+msgstr "구독한 클라우드 플러그인이 Multfila Cloud에서 반환되지 않았습니다."
 
 # AI Translated
 msgid "Failed to download cloud plugin."
